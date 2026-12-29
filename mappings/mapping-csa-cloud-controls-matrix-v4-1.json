@@ -1,0 +1,2308 @@
+{
+  "mapping-collection": {
+    "uuid": "3c9ed3e1-1a52-5e03-a5a6-43626960cad0",
+    "metadata": {
+      "title": "ESCCP \u2192 CSA Cloud Controls Matrix v4.1 informative references",
+      "last-modified": "2026-12-01T22:49:10+00:00",
+      "version": "2026-12",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "value": "DOE/CESER Energy Sector Cloud Cybersecurity Profile"
+        },
+        {
+          "name": "source-date",
+          "value": "2026-12"
+        },
+        {
+          "name": "mapping-layer-status",
+          "value": "draft-oscal-control-mapping-model"
+        },
+        {
+          "name": "relationship-semantics",
+          "value": "informative-reference (related-guidance, not equivalence)"
+        },
+        {
+          "name": "target-framework",
+          "value": "CSA Cloud Controls Matrix v4.1"
+        },
+        {
+          "name": "target-framework-citation",
+          "value": "CSA 2026"
+        }
+      ]
+    },
+    "mappings": [
+      {
+        "uuid": "0f53d2ab-3dc3-5176-832d-c4c2fac0b7ac",
+        "source-resource": {
+          "uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded",
+          "href": "catalog.json",
+          "type": "catalog"
+        },
+        "target-resource": {
+          "uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5",
+          "href": "urn:esccp-xref:framework:csa-cloud-controls-matrix-v4-1",
+          "type": "catalog",
+          "props": [
+            {
+              "name": "framework-name",
+              "value": "CSA Cloud Controls Matrix v4.1"
+            },
+            {
+              "name": "framework-citation",
+              "value": "CSA 2026"
+            },
+            {
+              "name": "status",
+              "value": "unstubbed"
+            }
+          ]
+        },
+        "maps": [
+          {
+            "uuid": "43446d06-b879-5fb8-afc3-98d99b6228a1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Data Security and Privacy Lifecycle Management (DSP)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "3035742e-0b76-5532-81c6-73ddcc96f99d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Governance, Risk and Compliance (GRC)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "b7dbd6ee-cb25-5866-873d-f91baede26d7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Business Continuity Management and Operational Resilience (BCR)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "f75f3d36-3a13-55e5-8381-9a8a7be6f319",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Governance, Risk and Compliance (GRC)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "2d8768d0-364b-55ba-9af2-1bcd663072be",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Governance, Risk and Compliance (GRC)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "f22e0cc2-17c5-5abe-a0be-84a5e85cc2b4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Governance, Risk and Compliance (GRC)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "f552718f-d0f7-5264-b3dd-094abf1831c4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Governance, Risk and Compliance (GRC)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "a98a868c-d317-540b-b18a-15856dee15e4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Human Resources (HRS)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "9c935a5d-b8f1-5fb0-b08c-aa479d081ee5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Human Resources (HRS)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "6f3d9616-ea0f-5f42-911d-95a83eb7de3b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.po-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "A&A-01, AIS-01, BCR-01, CCC-01, CEK-01, DCS-01, DCS-02, DCS-03, DCS-04, DCS-05, DSP-01, GRC-01, GRC-02, HRS-01, HRS-02, HRS-03, HRS-04, IAM-01, IAM-02, IPY-01, I&S-01, LOG-01, SEF-01, SEF-02, STA-01, STA-02, TVM-01, TVM-02, UEM-01",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "4ae8a282-14ad-5ddf-9fa8-45c3900809a8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.po-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "A&A-01, AIS-01, BCR-01, CCC-01, CEK-01, DCS-01, DCS-02, DCS-03, DCS-04, DCS-05, DSP-01, GRC-01, GRC-02, GRC-03, HRS-01, HRS-02, HRS-03, HRS-04, IAM-01, IAM-02, IPY-01, I&S-01, LOG-01, SEF-01, SEF-02, STA-01, STA-02, TVM-01, TVM-02, UEM-01",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "96317fd8-017c-5ac9-9162-65df2e5fb2f2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Supply Chain Management, Transparency, and Accountability (STA)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "ac2a74a2-ec2a-5622-87f5-fbe8091007b9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Supply Chain Management, Transparency, and Accountability (STA)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "5e8bb64a-97d2-580c-a6b4-49c889143280",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Supply Chain Management, Transparency, and Accountability (STA)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "7cc4049a-361a-5078-a065-2876aa3a616c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Supply Chain Management, Transparency, and Accountability (STA)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "e698656d-94f0-59be-b1e0-ed06584f3151",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Supply Chain Management, Transparency, and Accountability (STA)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "10c72a77-0634-5fa3-9b45-596ad98be704",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Interoperability & Portability (IPY)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "2cec4c20-7bac-5dd3-b021-384942f70b4b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Datacenter Security (DCS)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "dd102833-5b9d-5ecf-989c-aeafab9d3771",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Universal Endpoint Management (UEM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "876ff27c-690a-56f0-9e94-384e580e9035",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Datacenter Security (DCS)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "6f070f70-f481-5141-8331-d40518d58fc9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Infrastructure Security (I&S)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "ad730dd0-1344-528d-97a2-5740573d14d9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Supply Chain Management, Transparency, and Accountability (STA)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "6469ab03-1732-510f-bdbd-1b9d9445f283",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Datacenter Security (DCS)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "7bcb03be-ffd6-5a32-8089-a9ee825125a5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Data Security and Privacy Lifecycle Management (DSP)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "4705a4a6-1134-5b91-8a49-b5caa3008459",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Data Security and Privacy Lifecycle Management (DSP)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "087450c8-e510-564a-977b-429c5cc3f0cd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Data Security and Privacy Lifecycle Management (DSP)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "1fc0f534-0fc0-5cd4-b042-3ab19931a74d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Threat and Vulnerability Management (TVM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "32d58a4b-707a-5408-b985-2e57a01c2338",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Threat and Vulnerability Management (TVM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "4fa244a3-52be-5349-bf10-f8c0c44e5f0d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Governance, Risk and Compliance (GRC)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "af1daf0e-c343-5087-ad0e-92c9b30b85e7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Threat and Vulnerability Management (TVM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "830b11d6-5af3-5ad2-8e6b-6954790c2155",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Governance, Risk and Compliance (GRC)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "d737c5cf-c916-55da-9bf2-da91ec40f59e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Threat and Vulnerability Management (TVM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "35409a4e-0cf8-518c-948b-4fd9b0dc9774",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Governance, Risk and Compliance (GRC)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "e661a93c-20d9-5ff9-87b1-451e1aa09de5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Threat and Vulnerability Management (TVM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "fb2cd290-2af2-563a-8ed7-5e45db203843",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Change Control and Configuration Management (CCC)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "a2c0c22d-74a2-522b-9c2e-aae677dfdc69",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Audit and Assurance (A&A)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "330e5038-33d2-5abe-bee1-2471c1d0ea93",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Business Continuity Management and Operational Resilience (BCR)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "e4b1c8c6-5dd3-5821-9e83-7a1ae15044b8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "a6be7ff4-8a43-521a-a085-afdcd460293d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Threat and Vulnerability Management (TVM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "87bb152c-d6ea-5680-8609-c12dc8d404fe",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Business Continuity Management and Operational Resilience (BCR)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "3fea2053-ddc5-518f-8018-8d3ba05c27c3",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "7441468e-21d9-5a36-a4cc-1588cf273835",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Cryptography, Encryption & Key Management (CEK)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "82e35c78-991c-5716-849f-9bcbdbafe2c9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Identity and Access Management (IAM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "a8cc16c2-066d-5ac7-8a70-4b7efd2dd2ea",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Identity and Access Management (IAM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "b76b442c-a2e1-5ddb-aae2-78a24686706f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Datacenter Security (DCS)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "727dd62c-5e94-5b5a-aeaa-74383aa7c6fa",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Identity and Access Management (IAM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "3d398f01-fdf0-57c9-811f-acc6614e30d9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Identity and Access Management (IAM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "554843e3-add0-5162-bec4-367f0493a839",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Identity and Access Management (IAM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "0ed33a0f-108e-59b7-b984-f2caa455b1fb",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Datacenter Security (DCS)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "cfafa7e3-3652-5b2c-9657-e2fa67ae29cd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Human Resources (HRS)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "9826316f-6be4-5705-ba40-0a147696f5a5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.at-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Human Resources (HRS)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "00d54261-188d-5f97-9819-f5c53cdf5df4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.at-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Human Resources (HRS)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "6d0ffaa2-0ef2-5b96-aff2-4edf7da9b2cb",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Cryptography, Encryption & Key Management (CEK)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "8d636fec-81a4-5758-a342-621e246e0a51",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Data Security and Privacy Lifecycle Management (DSP)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "a10f020f-c4c4-5c60-9541-d20c01fc581b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Universal Endpoint Management (UEM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "d56fbc02-73ea-563e-8fdd-a262bbcf1440",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Cryptography, Encryption & Key Management (CEK)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "cab7fcd8-6639-5d9e-9f7d-18dc8a66dfd8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Data Security and Privacy Lifecycle Management (DSP)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "0743f1d4-ae44-5011-b74f-c0e0e710c1c1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Data Security and Privacy Lifecycle Management (DSP)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "2eacb4f1-9d3a-5471-a0b0-e00eb6e3f243",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Infrastructure Security (I&S)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "642e2519-025f-50fb-bc6c-aff3cc7f93f3",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-11",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Business Continuity Management and Operational Resilience (BCR)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "6779c1f4-aea2-5380-aa5f-8e9ce1037f49",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Cryptography, Encryption & Key Management (CEK)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "d45c76f3-54a6-5d25-915e-3d39c65e7f78",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Change Control and Configuration Management (CCC)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "1cc9fcdd-d27e-51da-aca7-c17f843f5d3c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Infrastructure Security (I&S)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "f9fcaa6b-72fe-5388-89d9-81b0065641f0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Application & Interface Security (AIS)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "ffd29df1-eb77-5ccd-95a4-c0de3d7d0d94",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Data Security and Privacy Lifecycle Management (DSP)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "f7261e72-160b-546f-8c37-a88f12f5fbb3",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Threat and Vulnerability Management (TVM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "1d543e16-512c-5113-91bc-871ed7fee71a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Universal Endpoint Management (UEM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "239eafc6-ae76-5657-907b-0294e73a35b1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Logging and Monitoring (LOG)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "cf9691cd-7af4-5860-9e75-8f974f1ffaed",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Universal Endpoint Management (UEM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "1cc26d6d-daa7-581b-9eda-cd8f7036d4b7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Application & Interface Security (AIS)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "93b26bb5-142a-50fd-9d02-d11f8608ca51",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Data Security and Privacy Lifecycle Management (DSP)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "76ccee02-fede-5413-b002-1da581ee477c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Infrastructure Security (I&S)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "64e9ad11-ee7a-5d2b-aa6f-9bbcab361df1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Datacenter Security (DCS)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "ea729f8f-d215-5eea-af5b-73a0410ab46f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Business Continuity Management and Operational Resilience (BCR)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "c5b3cbfe-015f-5c35-b41e-7d08876843f8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Datacenter Security (DCS)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "49d8b67f-4a1a-5a4a-bfd7-4cc4940c1c49",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Datacenter Security (DCS)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "8c5810d6-a1e1-52f9-b16c-ffa50db29626",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Infrastructure Security (I&S)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "615d2fca-3393-5f74-a785-18fc38b5d51c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Infrastructure Security (I&S)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "d1df7f45-ddae-53d6-b803-3f026e811751",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Logging and Monitoring (LOG)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "074c2150-dcb9-5874-82cb-2e0fb9af4e7a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Datacenter Security (DCS)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "95ecebb1-8f3c-5200-808a-1e831f8453d9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Logging and Monitoring (LOG)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "8e250e3f-f651-5622-9375-c5df3e94be8d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Universal Endpoint Management (UEM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "ff0c385a-3e6c-530c-8272-05e9cc2e49b1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Logging and Monitoring (LOG)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "8d6f9a9e-c539-5917-80c3-a0469f182367",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Universal Endpoint Management (UEM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "c92a8791-e85b-55fe-afd9-0820a0c88868",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Change Control and Configuration Management (CCC)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "0ecff370-be23-5fa1-8edd-6d1e5baef4f7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Logging and Monitoring (LOG)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "130e515d-67ea-56e7-9f45-4aa026ce3e0f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Universal Endpoint Management (UEM)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "5d1d68bc-5564-5847-8559-7d7db6a6fb99",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Logging and Monitoring (LOG)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "19308780-849c-501f-a77c-9f5d49e363c5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Logging and Monitoring (LOG)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "a87d7a3a-4f0a-577a-b248-4e8199c493b9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "7e510dd9-7a05-5ecb-81fd-6d4e245be973",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Logging and Monitoring (LOG)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "88b6e57a-9b9c-58d3-89ad-005048d58f2a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "f613e1f5-709c-5c68-ae41-de04b4c476ce",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "bbcd5ce7-6da5-5f3e-97f3-02523244d011",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "17c170e5-7190-5eff-b713-5fb482b12b03",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "19738d5d-f758-54eb-aa4c-10960aeca6ae",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "ac455073-3259-5d58-aa58-8e8e1b5853f3",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "04103323-b289-5d2e-9593-f0ef6b731e3f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "055b2dea-0c48-56e5-9b3a-8dcef854ec34",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "451e53e6-507b-5461-a6a6-1404573272ac",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "c2ca6b49-bc23-53e1-af4c-2e179a3a2596",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.co-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "cbbc82bc-fb58-56e6-891c-dd78ac9f49ad",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.co-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "f7d9286c-6325-538c-ac83-07150b86c7ef",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.mi-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "ec045f04-9103-5394-afed-c23f8b4eebd5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.mi-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "bf89dcfa-7b86-5dcb-9d27-00198d1a743b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "680865a3-f8c6-506f-a111-10616351f76c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "e6103af5-e26c-58eb-b3f7-d7f5db016ced",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "2ad49c4c-9f4c-5c80-876d-b4bb3f382384",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "66b1347e-57f1-51f9-9d98-29220543f8d2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "fbbf4f15-b124-5941-8a1e-ecdbf83b5e59",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "0de45911-5efd-5c72-a367-4ff4af142a02",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.co-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          },
+          {
+            "uuid": "c68c8e02-e131-559e-a33f-e19411a5aeda",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.co-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Security Incident Management, E-Discovery, and Cloud Forensics (SEF)",
+                "resource-uuid": "28fb12f5-7985-558f-bfd8-aefecd6370c5"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

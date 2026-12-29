@@ -1,0 +1,88 @@
+{
+  "mapping-collection": {
+    "uuid": "2c0965fe-ec45-59d9-adff-3454b511e6bc",
+    "metadata": {
+      "title": "ESCCP \u2192 NIST SP 800-61 Rev. 3 Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile informative references",
+      "last-modified": "2026-12-01T22:49:10+00:00",
+      "version": "2026-12",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "value": "DOE/CESER Energy Sector Cloud Cybersecurity Profile"
+        },
+        {
+          "name": "source-date",
+          "value": "2026-12"
+        },
+        {
+          "name": "mapping-layer-status",
+          "value": "draft-oscal-control-mapping-model"
+        },
+        {
+          "name": "relationship-semantics",
+          "value": "informative-reference (related-guidance, not equivalence)"
+        },
+        {
+          "name": "target-framework",
+          "value": "NIST SP 800-61 Rev. 3 Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile"
+        },
+        {
+          "name": "target-framework-citation",
+          "value": "NIST 2025b"
+        }
+      ]
+    },
+    "mappings": [
+      {
+        "uuid": "2a989493-b722-5818-9900-76832ad62889",
+        "source-resource": {
+          "uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded",
+          "href": "catalog.json",
+          "type": "catalog"
+        },
+        "target-resource": {
+          "uuid": "4982aeda-2e13-569d-b1ac-21cc8ccef9d3",
+          "href": "urn:esccp-xref:framework:nist-sp-800-61-rev-3-incident-response-recommendations-and-considerations-for-cybersecurity-risk-management-a-csf-2-0-community-profile",
+          "type": "catalog",
+          "props": [
+            {
+              "name": "framework-name",
+              "value": "NIST SP 800-61 Rev. 3 Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile"
+            },
+            {
+              "name": "framework-citation",
+              "value": "NIST 2025b"
+            },
+            {
+              "name": "status",
+              "value": "unstubbed"
+            }
+          ]
+        },
+        "maps": [
+          {
+            "uuid": "1005d7da-88d9-5b4a-9cde-d1c66f5336bf",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.IP: Information Protection Processes and Procedures",
+                "resource-uuid": "4982aeda-2e13-569d-b1ac-21cc8ccef9d3"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

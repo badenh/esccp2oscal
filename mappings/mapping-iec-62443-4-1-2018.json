@@ -1,0 +1,648 @@
+{
+  "mapping-collection": {
+    "uuid": "cf63e1c7-8504-57fe-9071-6b0508a50071",
+    "metadata": {
+      "title": "ESCCP \u2192 IEC 62443-4-1:2018 informative references",
+      "last-modified": "2026-12-01T22:49:10+00:00",
+      "version": "2026-12",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "value": "DOE/CESER Energy Sector Cloud Cybersecurity Profile"
+        },
+        {
+          "name": "source-date",
+          "value": "2026-12"
+        },
+        {
+          "name": "mapping-layer-status",
+          "value": "draft-oscal-control-mapping-model"
+        },
+        {
+          "name": "relationship-semantics",
+          "value": "informative-reference (related-guidance, not equivalence)"
+        },
+        {
+          "name": "target-framework",
+          "value": "IEC 62443-4-1:2018"
+        },
+        {
+          "name": "target-framework-citation",
+          "value": "IEC 2018"
+        }
+      ]
+    },
+    "mappings": [
+      {
+        "uuid": "fdb7edac-6589-53ba-a8e7-c179cfc16542",
+        "source-resource": {
+          "uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded",
+          "href": "catalog.json",
+          "type": "catalog"
+        },
+        "target-resource": {
+          "uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c",
+          "href": "urn:esccp-xref:framework:iec-62443-4-1-2018",
+          "type": "catalog",
+          "props": [
+            {
+              "name": "framework-name",
+              "value": "IEC 62443-4-1:2018"
+            },
+            {
+              "name": "framework-citation",
+              "value": "IEC 2018"
+            },
+            {
+              "name": "status",
+              "value": "unstubbed"
+            }
+          ]
+        },
+        "maps": [
+          {
+            "uuid": "7641934b-bb7f-5235-aa19-d9ef0e1920c6",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 1: Security management",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "4131a9fc-7f7b-5954-9840-3a34d90f56db",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 1: Security management",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "f6f32eb8-246d-5ecc-b0ce-fc63662509ae",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.po-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 1: Security management",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "09ed0afd-d094-5185-b1e2-a051d14f5602",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.po-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 1: Security management",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "70064384-d07e-5f62-92ef-d9891143f66c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 7: Security update management",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "051bc395-1e8c-5677-9eb3-c139b736ed5c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 5: Security verification and validation testing",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "d603e46c-057e-5e36-88a9-272d2b5f61ab",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 6: Management of security-related issues",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "13f608f2-ec42-57c3-9320-59862b30bda2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 6: Management of security-related issues",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "113ae79d-7e1b-5f04-b060-9abec0029b5a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 6: Management of security-related issues",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "2f201d36-4afe-554d-be1b-c58a3307cee6",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 6: Management of security-related issues",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "3e554bd2-e616-535d-b4ba-924a9e763b68",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 6: Management of security-related issues",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "6fed1d27-3041-5794-9446-721506f9ca78",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 6: Management of security-related issues",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "3b186571-8726-5f88-a6f3-4fbb462303da",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 6: Management of security-related issues",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "ad221d61-ce45-550d-927f-e2c5790ff348",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 6: Management of security-related issues",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "4c1c5652-5c84-533b-91d0-a8fbaeba6497",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 4: Secure implementation",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "6f7f663d-1a21-547d-afab-747d37be5f1d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 2: Specification of security requirements",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "19e971e2-1eaa-54fb-9a2b-a4e6b3fdfe33",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 6: Management of security-related issues",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "83790319-ac34-5472-be53-ce1dc7ccdf73",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 1: Security management",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "b719c9c0-b568-5a22-88c5-8dd7dd0ae911",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 4: Secure implementation",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "444fb7a5-1412-5268-b7c6-01c95bc36631",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 7: Security update management",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "03ea177f-d805-5a88-ba2b-24af9eb24791",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 7: Security update management",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "ee53d158-c359-5d78-a7e4-f72d7bda0d05",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 1: Security management",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "447e543c-5e24-5e85-9c7e-c9be35660b60",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 2: Specification of security requirements",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "d70eef72-0c2b-59f5-ae6e-573d242ab3db",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 3: Secure by design",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "03eb38ce-e86f-573a-8d22-60dcc6283cef",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 4: Secure implementation",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "3ce432e6-e890-5250-b08d-55783e7ef9bc",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 5: Security verification and validation testing",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "104beb01-92ff-5f4e-a018-c0b95f56e0c1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 6: Management of security-related issues",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "dee51af4-1322-5079-a509-87c7eb3cadba",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 7: Security update management",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          },
+          {
+            "uuid": "63523ad1-d684-5391-a4c3-e2ff4618a85f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Practice 8: Security guidelines",
+                "resource-uuid": "5fb57adb-2507-5082-b123-1cbcb7f03b8c"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

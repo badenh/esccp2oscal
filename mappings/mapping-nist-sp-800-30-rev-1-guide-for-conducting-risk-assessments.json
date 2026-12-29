@@ -1,0 +1,288 @@
+{
+  "mapping-collection": {
+    "uuid": "a3622846-cc9e-57db-9d96-f7b40820a74f",
+    "metadata": {
+      "title": "ESCCP \u2192 NIST SP 800-30 Rev. 1 Guide for Conducting Risk Assessments informative references",
+      "last-modified": "2026-12-01T22:49:10+00:00",
+      "version": "2026-12",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "value": "DOE/CESER Energy Sector Cloud Cybersecurity Profile"
+        },
+        {
+          "name": "source-date",
+          "value": "2026-12"
+        },
+        {
+          "name": "mapping-layer-status",
+          "value": "draft-oscal-control-mapping-model"
+        },
+        {
+          "name": "relationship-semantics",
+          "value": "informative-reference (related-guidance, not equivalence)"
+        },
+        {
+          "name": "target-framework",
+          "value": "NIST SP 800-30 Rev. 1 Guide for Conducting Risk Assessments"
+        },
+        {
+          "name": "target-framework-citation",
+          "value": "NIST 2012"
+        }
+      ]
+    },
+    "mappings": [
+      {
+        "uuid": "b4350a8c-62f4-5b6e-946d-16a385a99342",
+        "source-resource": {
+          "uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded",
+          "href": "catalog.json",
+          "type": "catalog"
+        },
+        "target-resource": {
+          "uuid": "7a189372-fdc5-5b86-be0f-f64ff4d815b1",
+          "href": "urn:esccp-xref:framework:nist-sp-800-30-rev-1-guide-for-conducting-risk-assessments",
+          "type": "catalog",
+          "props": [
+            {
+              "name": "framework-name",
+              "value": "NIST SP 800-30 Rev. 1 Guide for Conducting Risk Assessments"
+            },
+            {
+              "name": "framework-citation",
+              "value": "NIST 2012"
+            },
+            {
+              "name": "status",
+              "value": "unstubbed"
+            }
+          ]
+        },
+        "maps": [
+          {
+            "uuid": "91a976cb-0e5e-5248-af51-b7f0121aff85",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Risk Assessment (RA)",
+                "resource-uuid": "7a189372-fdc5-5b86-be0f-f64ff4d815b1"
+              }
+            ]
+          },
+          {
+            "uuid": "fc9275eb-7c13-5384-9a6d-a13f3abacaea",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "System and Information Integrity (SI)",
+                "resource-uuid": "7a189372-fdc5-5b86-be0f-f64ff4d815b1"
+              }
+            ]
+          },
+          {
+            "uuid": "2f15eb70-6b9b-5031-bb54-cb0d514690c2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Risk Assessment (RA)",
+                "resource-uuid": "7a189372-fdc5-5b86-be0f-f64ff4d815b1"
+              }
+            ]
+          },
+          {
+            "uuid": "d3b98ba1-845b-5cc8-8f3d-8c0cb705ccaa",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Risk Assessment (RA)",
+                "resource-uuid": "7a189372-fdc5-5b86-be0f-f64ff4d815b1"
+              }
+            ]
+          },
+          {
+            "uuid": "7a1bfc35-1018-5755-8d77-64c4a8ad0edc",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Risk Assessment (RA)",
+                "resource-uuid": "7a189372-fdc5-5b86-be0f-f64ff4d815b1"
+              }
+            ]
+          },
+          {
+            "uuid": "a2410514-ddf0-5931-9c72-cb260e9771ff",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Risk Assessment (RA)",
+                "resource-uuid": "7a189372-fdc5-5b86-be0f-f64ff4d815b1"
+              }
+            ]
+          },
+          {
+            "uuid": "91816f76-cd7e-5eae-9c57-6255e7f25292",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Configuration Management (CM)",
+                "resource-uuid": "7a189372-fdc5-5b86-be0f-f64ff4d815b1"
+              }
+            ]
+          },
+          {
+            "uuid": "f8e4b2ac-4134-52a4-b870-ff1d41217f10",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Risk Assessment (RA)",
+                "resource-uuid": "7a189372-fdc5-5b86-be0f-f64ff4d815b1"
+              }
+            ]
+          },
+          {
+            "uuid": "40b4ce20-473f-5d5e-9646-74f1b5b224e2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "System and Information Integrity (SI)",
+                "resource-uuid": "7a189372-fdc5-5b86-be0f-f64ff4d815b1"
+              }
+            ]
+          },
+          {
+            "uuid": "b7bc6813-37a0-5977-bf3c-90cf51c90a66",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Supply Chain Risk Management (SR)",
+                "resource-uuid": "7a189372-fdc5-5b86-be0f-f64ff4d815b1"
+              }
+            ]
+          },
+          {
+            "uuid": "81766d39-c307-5009-828c-683bee8e64ad",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Supply Chain Risk Management (SR)",
+                "resource-uuid": "7a189372-fdc5-5b86-be0f-f64ff4d815b1"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

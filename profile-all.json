@@ -1,0 +1,47 @@
+{
+  "profile": {
+    "uuid": "b23befdf-19e3-52cf-824e-954b12f17aa4",
+    "metadata": {
+      "title": "Energy Sector Cloud Cybersecurity Profile \u2014 Include All",
+      "last-modified": "2026-12-01T22:42:19+00:00",
+      "version": "2026-12",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "value": "DOE/CESER Energy Sector Cloud Cybersecurity Profile"
+        },
+        {
+          "name": "source-date",
+          "value": "2026-12"
+        },
+        {
+          "name": "selection-strategy",
+          "value": "include-all"
+        }
+      ]
+    },
+    "imports": [
+      {
+        "href": "#da9e9973-fb03-5ef3-bc4c-d4366e2423c0",
+        "include-all": {}
+      }
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "da9e9973-fb03-5ef3-bc4c-d4366e2423c0",
+          "title": "Energy Sector Cloud Cybersecurity Profile",
+          "rlinks": [
+            {
+              "href": "catalog.json"
+            }
+          ]
+        }
+      ]
+    },
+    "merge": {
+      "as-is": true
+    }
+  }
+}

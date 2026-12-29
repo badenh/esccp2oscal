@@ -1,0 +1,2268 @@
+{
+  "mapping-collection": {
+    "uuid": "a27bff68-932a-50bd-a2e5-a53a4e141f73",
+    "metadata": {
+      "title": "ESCCP \u2192 CRI Cloud Profile v2.0 informative references",
+      "last-modified": "2026-12-01T22:49:10+00:00",
+      "version": "2026-12",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "value": "DOE/CESER Energy Sector Cloud Cybersecurity Profile"
+        },
+        {
+          "name": "source-date",
+          "value": "2026-12"
+        },
+        {
+          "name": "mapping-layer-status",
+          "value": "draft-oscal-control-mapping-model"
+        },
+        {
+          "name": "relationship-semantics",
+          "value": "informative-reference (related-guidance, not equivalence)"
+        },
+        {
+          "name": "target-framework",
+          "value": "CRI Cloud Profile v2.0"
+        },
+        {
+          "name": "target-framework-citation",
+          "value": "CRI 2024"
+        }
+      ]
+    },
+    "mappings": [
+      {
+        "uuid": "37bcf5c0-f605-52c2-8c81-6f4edd627741",
+        "source-resource": {
+          "uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded",
+          "href": "catalog.json",
+          "type": "catalog"
+        },
+        "target-resource": {
+          "uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9",
+          "href": "urn:esccp-xref:framework:cri-cloud-profile-v2-0",
+          "type": "catalog",
+          "props": [
+            {
+              "name": "framework-name",
+              "value": "CRI Cloud Profile v2.0"
+            },
+            {
+              "name": "framework-citation",
+              "value": "CRI 2024"
+            },
+            {
+              "name": "status",
+              "value": "unstubbed"
+            }
+          ]
+        },
+        "maps": [
+          {
+            "uuid": "5a0007e8-c929-5b2d-8baf-019dba93fc03",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.OC-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "c741301d-77fd-5e42-ab9c-aecd8b78cbba",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.OC-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "8252dac0-bd54-5ff8-878a-46de92cd38e2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.OC-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "2129ffdb-19ff-5d68-871b-288b746f1b98",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.OC-04",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "91b33cf4-c7ee-55b3-ba4a-8effab918c12",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.OC-05",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "d7365ce1-f317-5a1f-9369-7ab3828353fd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.RM-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "f483f48a-13bb-5b04-9cfe-9d6f91b6f21d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.RM-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "ffcd716f-a839-5ba3-ab10-73af167aac1e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.RM-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "74c205cf-801f-586f-9366-6ddd0ad76b8a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.RM-04",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "af8054fc-0e35-51df-9d82-a70e43bd5658",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.RM-05",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "f41e0a9b-4f9a-53eb-ad3d-6aa2a915af1f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.RM-06",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "3ec9368f-ae89-567e-a42b-9b878b11d9c7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.RM-07",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "cc855030-3584-5ef2-bd57-3b084e766873",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.RR-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "4dcc05b4-bd90-542f-8e02-a347bc415ec1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.RR-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "3c45459b-80ce-5ee4-b431-4fae7c8ca0c6",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.RR-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "718f7c71-0b6d-5a91-8474-027e08914520",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.RR-04",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "68c980f7-c699-5abc-99da-77a7cd490951",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.po-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.PO-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "7bb21002-737b-5b93-a242-d4b02bafb248",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.po-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.PO-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "395e4dbd-c063-5759-af92-6cc7cd5e50ed",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.ov-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.OV-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "31616b7f-590d-5590-911a-d103b9f303fa",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.ov-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.OV-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "da1ff1e4-b464-5735-9a1b-981840ba5af1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.ov-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.OV-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "72bc387d-80c2-5e92-a707-06b39d1a6a7c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.SC-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "84005897-c988-55cf-b9e3-315fe2b3beb8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.SC-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "6cc311ce-3cae-5b0c-aeb7-a9b7edd14c7d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.SC-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "d7830fe3-fec6-5d49-9e04-1b28055d44d8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.SC-04",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "b4b56bcd-58f3-5563-8cc4-e7187af138a3",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "EX.CN-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "12cc176a-4f0a-5cca-9c49-a801ab3317cd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "EX.CN-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "d6864abd-a6fd-549b-a0a3-3b81e9dbf776",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "EX.DD-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "bddfb8f2-861c-560f-adcc-e45dfa617840",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "EX.DD-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "98dee68a-1e04-50de-856d-6ddf75bea8e4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "EX.MM-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "8cd18e2f-c4c6-5e42-9b0d-2bd3bdc58cfb",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "EX.MM-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "6a4e170b-e0f2-580d-b1b3-fde4040d6a9b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.SC-08",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "4ba91f75-886d-59ef-b248-6980718862c4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "GV.SC-09",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "e5fa0b41-f1a3-5db1-86d7-21aeb3cee6b8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "EX.TR-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "dd5cb241-fdc6-57e8-a38a-f94c3d554f2c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "EX.TR-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "42a23dab-d25f-5d9d-bd34-fe755d950330",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.AM-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "7472e76e-cd68-5781-a58a-45b194712224",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.AM-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "9c89c9b3-8b9a-5203-8b42-7f26a1f5f977",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.AM-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "b80c0cb5-ec0f-53d6-9397-329734aa072a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.AM-04",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "bdd020da-28ae-5ffd-9225-16fae2e3d8a5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.AM-05",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "19d5fa92-5f30-5848-b22d-be092eb9401e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.AM-07",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "cde08082-539b-5c60-bc2e-232ef8cda2b8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.AM-08",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "49457fcf-80ee-5fa0-9b84-77f4ca24d23c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.RA-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "2edba534-1e34-585e-8933-63f4153e098f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.RA-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "c7e75e84-6366-5efa-97e5-48ecd353f667",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.RA-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "838bb8a7-312a-59be-8708-bd3bf7d7365c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.RA-04",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "2bde893c-ec4a-5eea-97de-4340db32452f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.RA-05",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "b46e2041-604e-5a30-8bee-edfda0599570",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.RA-06",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "6e56bca5-a27f-589b-85d2-2d97cd666d95",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.RA-07",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "0bef87bc-f651-597d-91f6-a31d6e8bc221",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.RA-08",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "3766aba8-796a-58d7-ac66-341cb80ad2f1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "EX.DD-04",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "68989668-0e7c-540d-a05b-09cf78d39f11",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "EX.DD-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "607903da-e123-599b-bd16-acf371c607fe",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.IM-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "411c82af-4434-5b6a-b900-a9551acccefd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.IM-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "a5d1654d-1486-5410-9105-1f170e9f5be9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.IM-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "7dc7d871-069b-5d41-98b0-350a248b4e61",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.IM-04",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "0e5b2cb9-1969-5bea-9b1f-6439793e64e7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.AA-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "fc293979-e571-50c7-9241-63344f5c1b9e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.AA-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "5abaf2d8-b8fe-5d28-83c9-888acb7f28be",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.AA-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "659e68f1-1590-5970-9fdb-5e4ecac51d2c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.AA-04",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "38f21b6f-8e23-5c2b-a8f2-df7370d7968d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.AA-05",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "883c7584-51a5-5d8f-9024-f4a911053dd9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.AA-06",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "61fac5e0-15a5-550a-8422-dc7cd971437d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.at-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.AT-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "dcdcd31e-4684-5a02-be6a-05a2b9ced3dc",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.at-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.AT-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "9af82a74-fe98-50e7-b4f3-8d3c73426e7d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.DS-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "c0eedc5d-5656-51f5-b2b2-6cc578e77413",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.DS-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "bc1d73f7-8441-56eb-b8af-c0bf563c40b8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.DS-10",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "a35c68cd-ee78-5212-8d44-3a44e764c4cd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-11",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.DS-11",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "3d23ac50-a13d-56db-a8f2-77c7733797f0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.PS-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "1944b3a2-6bb5-5326-92e2-a459cb61317f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.PS-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "74ffd24c-6a1c-5c20-af88-724a27355afd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.PS-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "6b929ba1-9706-5428-8216-3b10cf7e6c72",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.PS-04",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "38d42ad0-645f-5848-b17e-293953f55bb4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.PS-05",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "378400ac-7959-5d09-9d9b-b79010ecb223",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.PS-06",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "7911c470-445d-5bad-8811-4295cf8fab1c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.IR-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "0b5a51cb-c29a-52f5-abf6-ac9894dc9bc1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.IR-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "92896c05-7d40-55b8-9900-278b7b666457",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.IR-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "1bee30e4-74b7-5338-a985-13fce83ac04c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.IR-04",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "0e75e43f-499e-5beb-81ea-ddbec3333f50",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.CM-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "3628dcd3-8cf0-5722-848e-51e765be5b6a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.CM-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "4c9775b9-ba5c-5ddb-b403-9debc6445ae4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.CM-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "15fe820b-6be7-561e-a96d-4cf2fb010ae8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.CM-06",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "c928943c-f30d-59f2-a886-6c7f8b378e4f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.CM-09",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "a6699c26-d618-50dc-8228-188c819aadf1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.AE-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "6c74e561-b726-5d7f-a3ed-58907df9173b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.AE-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "03f168f9-b478-5bf4-8423-b38ae25ff077",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.AE-04",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "ed8d3c15-3fcc-52be-aad0-e8c58bc44717",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.AE-06",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "c97ddcef-3c20-59db-ac9b-356570777c0d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.AE-07",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "bcee3bbc-deb7-554e-8ac6-597dd4283fe6",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.AE-08",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "240d6258-fc2c-51b2-a40d-98a1e7db9c9a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.MA-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "dd00f853-4e03-5ad9-912f-577bfb6a57d2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.MA-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "62c8480e-2faf-5a14-8219-1832a433b869",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.MA-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "66b1039d-5e92-5b37-bde0-df9796364711",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.MA-04",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "2e93418c-9d7f-52a4-bb5d-15344398aed8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.MA-05",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "c1c68098-039d-535e-9a93-cedc073780db",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.AN-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "ed12933b-11bc-5784-83c1-1e8dc19a61e6",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.AN-06",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "8ba53786-a5f0-534e-8571-8c039c13d28a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.AN-07",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "c9b16da3-db76-5fa2-b297-96dcc1c3c0fa",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.AN-08",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "dc8e7fed-126f-58af-9414-e40fde84ee28",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.co-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.CO-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "1e17650f-aee7-58e2-b17b-42a96fa70444",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.co-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.CO-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "005fe453-52f1-56a0-88e7-2b43d9ac14c3",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.mi-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.MI-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "ecde4019-dd07-54a4-9299-4725e0878fde",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.mi-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.MI-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "bc468e0c-35d4-5b71-b67c-e4d27515af17",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RC.RP-01",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "d712a6e2-8999-5745-9e40-2a8d02d833ff",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RC.RP-02",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "20f3a886-9afe-5155-90cd-d69e1b7d46de",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RC.RP-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "dc655b54-d149-5a5a-90e3-f50022e5930a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RC.RP-04",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "b13a14dd-64a7-5774-9656-9df0343a12d5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RC.RP-05",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "4058ea5e-dc8e-5cbb-925d-905e9a59da8b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RC.RP-06",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "31c5da4f-7afc-5ba6-a05b-61443f3998f3",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.co-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RC.CO-03",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          },
+          {
+            "uuid": "208f5228-cb73-58df-a98c-ca9414634f77",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.co-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RC.CO-04",
+                "resource-uuid": "7c41ab0e-e48a-5ebe-bebf-b77320d2cea9"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "generated": "2026-12-01T22:49:10+00:00",
+  "source-catalog": "catalog.json",
+  "mappings": [
+    {
+      "framework": "ISO/IEC 27017:2026",
+      "citation": "ISO/IEC 2026",
+      "file": "mapping-iso-iec-27017-2026.json",
+      "map-count": 226
+    },
+    {
+      "framework": "NIST SP 800-53 Rev. 5",
+      "citation": "NIST 2025a",
+      "file": "mapping-nist-sp-800-53-rev-5.json",
+      "map-count": 149
+    },
+    {
+      "framework": "CSA Cloud Controls Matrix v4.1",
+      "citation": "CSA 2026",
+      "file": "mapping-csa-cloud-controls-matrix-v4-1.json",
+      "map-count": 112
+    },
+    {
+      "framework": "CRI Cloud Profile v2.0",
+      "citation": "CRI 2024",
+      "file": "mapping-cri-cloud-profile-v2-0.json",
+      "map-count": 110
+    },
+    {
+      "framework": "NIST SP 800-82 Rev. 3",
+      "citation": "NIST 2023b",
+      "file": "mapping-nist-sp-800-82-rev-3.json",
+      "map-count": 82
+    },
+    {
+      "framework": "MITRE ATT&CK for ICS v19.2",
+      "citation": "MITRE 2026",
+      "file": "mapping-mitre-att-ck-for-ics-v19-2.json",
+      "map-count": 67
+    },
+    {
+      "framework": "CIS Critical Security Controls v8.1",
+      "citation": "CIS 2024",
+      "file": "mapping-cis-critical-security-controls-v8-1.json",
+      "map-count": 65
+    },
+    {
+      "framework": "IEC 62443-3-3:2013",
+      "citation": "IEC 2013",
+      "file": "mapping-iec-62443-3-3-2013.json",
+      "map-count": 34
+    },
+    {
+      "framework": "IEC 62443-4-1:2018",
+      "citation": "IEC 2018",
+      "file": "mapping-iec-62443-4-1-2018.json",
+      "map-count": 29
+    },
+    {
+      "framework": "NIST SP 800-30 Rev. 1 Guide for Conducting Risk Assessments",
+      "citation": "NIST 2012",
+      "file": "mapping-nist-sp-800-30-rev-1-guide-for-conducting-risk-assessments.json",
+      "map-count": 11
+    },
+    {
+      "framework": "NIST SP 800-63A-4",
+      "citation": "NIST 2025d",
+      "file": "mapping-nist-sp-800-63a-4.json",
+      "map-count": 2
+    },
+    {
+      "framework": "NIST SP 800-63B-4",
+      "citation": "NIST 2025e",
+      "file": "mapping-nist-sp-800-63b-4.json",
+      "map-count": 2
+    },
+    {
+      "framework": "NIST SP 800-61 Rev. 3 Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile",
+      "citation": "NIST 2025b",
+      "file": "mapping-nist-sp-800-61-rev-3-incident-response-recommendations-and-considerations-for-cybersecurity-risk-management-a-csf-2-0-community-profile.json",
+      "map-count": 1
+    },
+    {
+      "framework": "NIST SP 800-63C-4",
+      "citation": "NIST 2025f",
+      "file": "mapping-nist-sp-800-63c-4.json",
+      "map-count": 1
+    }
+  ]
+}

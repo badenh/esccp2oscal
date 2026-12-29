@@ -1,0 +1,108 @@
+{
+  "mapping-collection": {
+    "uuid": "0ab36d5b-3038-5aec-8c4b-a6550f999530",
+    "metadata": {
+      "title": "ESCCP \u2192 NIST SP 800-63B-4 informative references",
+      "last-modified": "2026-12-01T22:49:10+00:00",
+      "version": "2026-12",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "value": "DOE/CESER Energy Sector Cloud Cybersecurity Profile"
+        },
+        {
+          "name": "source-date",
+          "value": "2026-12"
+        },
+        {
+          "name": "mapping-layer-status",
+          "value": "draft-oscal-control-mapping-model"
+        },
+        {
+          "name": "relationship-semantics",
+          "value": "informative-reference (related-guidance, not equivalence)"
+        },
+        {
+          "name": "target-framework",
+          "value": "NIST SP 800-63B-4"
+        },
+        {
+          "name": "target-framework-citation",
+          "value": "NIST 2025e"
+        }
+      ]
+    },
+    "mappings": [
+      {
+        "uuid": "e21afc0e-0a8c-589a-85c4-b4df660b5292",
+        "source-resource": {
+          "uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded",
+          "href": "catalog.json",
+          "type": "catalog"
+        },
+        "target-resource": {
+          "uuid": "5787008b-99ed-56df-b1d8-897447c76fe6",
+          "href": "urn:esccp-xref:framework:nist-sp-800-63b-4",
+          "type": "catalog",
+          "props": [
+            {
+              "name": "framework-name",
+              "value": "NIST SP 800-63B-4"
+            },
+            {
+              "name": "framework-citation",
+              "value": "NIST 2025e"
+            },
+            {
+              "name": "status",
+              "value": "unstubbed"
+            }
+          ]
+        },
+        "maps": [
+          {
+            "uuid": "a37e4d49-9910-5f6b-aab8-8d332f0bcc53",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.AC: Identity Management and Access Control",
+                "resource-uuid": "5787008b-99ed-56df-b1d8-897447c76fe6"
+              }
+            ]
+          },
+          {
+            "uuid": "8fd4da54-d2d3-58e5-a0a3-7bcd730deb14",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Remote Access",
+                "resource-uuid": "5787008b-99ed-56df-b1d8-897447c76fe6"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

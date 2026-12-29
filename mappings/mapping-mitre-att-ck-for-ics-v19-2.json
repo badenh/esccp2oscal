@@ -1,0 +1,1408 @@
+{
+  "mapping-collection": {
+    "uuid": "f467b3fd-5f43-513d-8437-e389fb818174",
+    "metadata": {
+      "title": "ESCCP \u2192 MITRE ATT&CK for ICS v19.2 informative references",
+      "last-modified": "2026-12-01T22:49:10+00:00",
+      "version": "2026-12",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "value": "DOE/CESER Energy Sector Cloud Cybersecurity Profile"
+        },
+        {
+          "name": "source-date",
+          "value": "2026-12"
+        },
+        {
+          "name": "mapping-layer-status",
+          "value": "draft-oscal-control-mapping-model"
+        },
+        {
+          "name": "relationship-semantics",
+          "value": "informative-reference (related-guidance, not equivalence)"
+        },
+        {
+          "name": "target-framework",
+          "value": "MITRE ATT&CK for ICS v19.2"
+        },
+        {
+          "name": "target-framework-citation",
+          "value": "MITRE 2026"
+        }
+      ]
+    },
+    "mappings": [
+      {
+        "uuid": "01e55e54-4908-5b67-b4b4-8d8e2f14621f",
+        "source-resource": {
+          "uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded",
+          "href": "catalog.json",
+          "type": "catalog"
+        },
+        "target-resource": {
+          "uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4",
+          "href": "urn:esccp-xref:framework:mitre-att-ck-for-ics-v19-2",
+          "type": "catalog",
+          "props": [
+            {
+              "name": "framework-name",
+              "value": "MITRE ATT&CK for ICS v19.2"
+            },
+            {
+              "name": "framework-citation",
+              "value": "MITRE 2026"
+            },
+            {
+              "name": "status",
+              "value": "unstubbed"
+            }
+          ]
+        },
+        "maps": [
+          {
+            "uuid": "18cf9923-d9c1-508d-ad6f-3ee4179e86e7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0817: Supply Chain Management",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "96f52995-d203-5ed0-b7b6-33be488abce4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0916: Vulnerability Scanning",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "809b7222-f1a8-5ad8-894a-1ba6bc1e0b5a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0919: Threat Intelligence Program",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "f417d684-0f75-505e-a31c-2ac346f610b5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0946: Boot Integrity",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "1664e4f2-32fa-5da5-bf5d-35911627dc9c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0947: Audit",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "87d4e195-27be-5fe8-b8b0-e676e417bd90",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0918: User Account Management",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "d1b9016f-61ff-507d-9d9b-e17c82ac6ac7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0926: Privileged Account Management",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "7244e47a-5604-561d-8097-dc32766febb0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0918: User Account Management",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "742dbeb0-2aa3-5f0c-93e0-d8e632cd27f9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0926: Privileged Account Management",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "5896c032-31a3-5c45-bb55-ae304f0f4d93",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0802: Communication Authenticity",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "76077525-1e91-52ef-9084-4611efdf00af",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0804: Human User Authentication",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "398d98d7-a11d-58d4-8b5d-1ed9c26622bc",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0813: Software Process and Device Authentication",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "61b78104-e5ed-51bf-a902-795a5e29c527",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0927: Password Policies",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "2dcabb81-f9c8-5080-a000-3ab0c04b4ec0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0932: Multi-factor Authentication",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "cc0a0f51-c89e-5af9-a1d2-2772f68a6e44",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0936: Account Use Policies",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "2cffe6fc-481c-5d9f-a888-7c0ddf4077b2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0800: Authorization Enforcement",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "5bebc243-a670-560a-b105-52b9603fc9e0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0801: Access Management",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "2c470174-07b3-50ab-8dd6-05c8f2f392ad",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0922: Restrict File and Directory Permissions",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "72345a36-0053-59dc-a4f5-1d0db91d2c75",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0947: Audit",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "eb18b9e9-e320-5eee-9dbc-e1a4277efa05",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0934: Limit Hardware Installation",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "742e6831-e674-59e4-baa9-d37e6ab30afc",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.at-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0917: User Training",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "e7a33e1d-d70f-5622-993e-992aec2cd6c5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.at-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0913: Application Developer Guidance",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "774033f1-0999-5dc8-90d1-30377c3c69b9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.at-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0917: User Training",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "99c8d532-5ba3-562d-bd3c-f952d5cb069e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0803: Data Loss Prevention",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "913ba98d-12f0-5cf2-90ca-44046c06327a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0922: Restrict File and Directory Permissions",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "418896bc-eed8-5531-977b-e2254fa2b19e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0941: Encrypt Sensitive Information",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "c11304f4-cd7b-5507-b4ac-dd84f7e8d8e1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0803: Data Loss Prevention",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "db32ea99-19c3-5c8a-b423-f4a38fdd1cbe",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0808: Encrypt Network Traffic",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "0e7933be-145d-5a4a-8dd1-bb81cd16e7db",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0928: Operating System Configuration",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "96ae03e4-953a-5e39-acb2-74911ad26ce4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0948: Application Isolation and Sandboxing",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "10fafd85-53f3-5328-aa92-736e63a4e340",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-11",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0953: Data Backup",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "0550660e-c109-51fa-a5f8-4caa6ec2d319",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0814: Static Network Configuration",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "41f4343d-f5e3-507a-b5d2-2fb8a39912fb",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0915: Active Directory Configuration",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "29d53897-fa09-5419-a8ee-42dd16691e41",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0924: Restrict Registry Permissions",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "7eb405de-748f-571a-a583-5ee2e74073be",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0928: Operating System Configuration",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "48c3e235-5dcb-5498-8acb-97e583f8defb",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0947: Audit",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "3b28b168-003c-59bb-b63e-c4e889fa9832",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0954: Software Configuration",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "6d277ce5-eaac-523f-adb4-e9bf215357da",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0928: Operating System Configuration",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "cdbf7c06-e34b-5dd4-8e79-75e9000ca087",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0942: Disable or Remove Feature or Program",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "c68c1c12-3d67-5771-9818-371148deee88",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0947: Audit",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "895f8446-f3df-5b54-98aa-08c29bfe57eb",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0951: Update Software",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "5f690461-1ffc-5b51-863c-d0122f7fa0e7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0954: Software Configuration",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "86fb0bab-83af-5695-aebe-b38556dafc79",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0947: Audit",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "b611ab7a-d02e-5a48-ac6e-26d326661de4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0938: Execution Prevention",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "4d89fa9b-0a27-5ee3-a984-abc48552c967",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0944: Restrict Library Loading",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "a835a1b5-d77d-5fb2-b3f7-aa3b48d53aa4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0945: Code Signing",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "c9f55fd2-8118-55f7-a546-078f68799ba9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0949: Antivirus/Antimalware",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "20a439e3-b172-577f-a092-af68464a0a7b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0913: Application Developer Guidance",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "c393556a-edf3-5bca-b5d5-a9f183845d37",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0802: Communication Authenticity",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "ac894a83-a641-5ec7-a9e0-8d37e52c28c3",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0807: Network Allowlists",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "33a39cf2-ad93-57e2-a3b4-d90a09bebcfe",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0814: Static Network Configuration",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "21158849-1762-5b8f-a765-d786b29a4d6c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0930: Network Segmentation",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "d9e09318-722f-5b98-a5d2-58c7bca2765a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0931: Network Intrusion Prevention",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "a82a3160-22e6-57d8-8907-82b5027b49e0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0935: Limit Access to Resource Over Network",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "f776a88b-076a-5d4b-bb6b-c4cf5e922c67",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0937: Filter Network Traffic",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "85f41b85-1594-505c-b287-25b855bcd10c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0811: Redundancy of Service",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "6e5acdc3-7162-5a22-a275-172fbd8273ae",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0815: Watchdog Timers",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "e5c81b76-4672-5560-8523-7245eaafa313",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0953: Data Backup",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "b45b529a-7f8b-599d-b3d8-b564b021b854",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0920: SSL/TLS Inspection",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "a9633486-b9b7-5ce7-8014-3777f29d4a0f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0931: Network Intrusion Prevention",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "d043d6d7-7e1b-5cd5-ad22-ec688e410b01",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0803: Data Loss Prevention",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "66efaae8-0cc8-563c-87c9-e091631bb3b4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0921: Restrict Web-Based Content",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "4c8f5fed-57e5-5666-a32c-ab6d8770db83",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0947: Audit",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "1350d30c-047c-5396-aee0-0e3763d51272",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0949: Antivirus/Antimalware",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "7836be58-623f-53f3-a0da-b604abfc4596",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0950: Exploit Protection",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "44854230-0797-598d-9be9-0ab3f16205b8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.co-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0810: Out-of-Band Communications Channel",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          },
+          {
+            "uuid": "5d7f3347-5298-58eb-b33a-956d8cc7f0e0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.co-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "M0810: Out-of-Band Communications Channel",
+                "resource-uuid": "c4e8e1ec-719a-52f8-a265-749c8a335df4"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

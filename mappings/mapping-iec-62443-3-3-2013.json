@@ -1,0 +1,748 @@
+{
+  "mapping-collection": {
+    "uuid": "1be7424d-2dba-5b7e-a034-d2e2216e6242",
+    "metadata": {
+      "title": "ESCCP \u2192 IEC 62443-3-3:2013 informative references",
+      "last-modified": "2026-12-01T22:49:10+00:00",
+      "version": "2026-12",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "value": "DOE/CESER Energy Sector Cloud Cybersecurity Profile"
+        },
+        {
+          "name": "source-date",
+          "value": "2026-12"
+        },
+        {
+          "name": "mapping-layer-status",
+          "value": "draft-oscal-control-mapping-model"
+        },
+        {
+          "name": "relationship-semantics",
+          "value": "informative-reference (related-guidance, not equivalence)"
+        },
+        {
+          "name": "target-framework",
+          "value": "IEC 62443-3-3:2013"
+        },
+        {
+          "name": "target-framework-citation",
+          "value": "IEC 2013"
+        }
+      ]
+    },
+    "mappings": [
+      {
+        "uuid": "31903de3-656a-55da-9b95-a164291952a9",
+        "source-resource": {
+          "uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded",
+          "href": "catalog.json",
+          "type": "catalog"
+        },
+        "target-resource": {
+          "uuid": "93e0e17e-4945-578b-927c-8ef8068c6557",
+          "href": "urn:esccp-xref:framework:iec-62443-3-3-2013",
+          "type": "catalog",
+          "props": [
+            {
+              "name": "framework-name",
+              "value": "IEC 62443-3-3:2013"
+            },
+            {
+              "name": "framework-citation",
+              "value": "IEC 2013"
+            },
+            {
+              "name": "status",
+              "value": "unstubbed"
+            }
+          ]
+        },
+        "maps": [
+          {
+            "uuid": "bd1e925e-49d3-5d3c-bfa4-dd971e87dad6",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 3: System integrity",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "9e1a344b-a196-53b0-b3c1-7360c28e9f59",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 1: Identification and authentication control",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "ac91eb17-bc27-5f05-9542-59855cb9f373",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 1: Identification and authentication control",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "8f8e4c83-6552-54d7-88d5-a7b5ec4261d8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 1: Identification and authentication control",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "1548bd02-7ce9-591a-8d88-2521944cbe91",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 1: Identification and authentication control",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "85204d8a-9dca-5cb4-bd26-f20ba1c15bda",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 2: Use control",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "366163be-84ca-594a-9af7-2d7119e411dd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 3: System integrity",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "f4218f25-5642-5d42-95a3-93017b20343e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 4: Data confidentiality",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "e37ec2b3-b289-5176-8a09-02fa25d4e3f2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 3: System integrity",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "67da5793-0761-5ecd-9d4d-6a081fd12cd8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 4: Data confidentiality",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "3c41c6c8-ccae-590b-bb88-2d6fa78006c5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 3: System integrity",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "e11f5178-54f1-5ea4-9d66-9cc4946bffa8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 4: Data confidentiality",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "7e6b0426-408b-5bfd-9ef0-fbd9cc02d7e8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-11",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 7: Resource availability",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "2bd8b73a-afb0-52d4-a8ed-b1d646ef44ba",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 7: Resource availability",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "b2299408-6a96-5ade-888d-c9d844dbab19",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 3: System integrity",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "e7eda15a-f294-5a49-9a54-863890cbb49f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 2: Use control",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "c7380d6d-d59f-593f-91a0-0c223acccc17",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 3: System integrity",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "f8671136-59bd-504b-a9cf-877568b7ea79",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 2: Use control",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "695a6f96-89fe-5aa4-842b-90701a4b95ee",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 5: Restricted data flow",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "7bf87c28-d1b4-57c6-bf80-b41ca3c75901",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 7: Resource availability",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "5d738b3d-468c-5bf8-acd3-b9f1cde43a50",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 7: Resource availability",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "e66a5b67-95be-577a-8544-367afd62941b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 6: Timely response to events",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "d8174830-e53c-5364-ba5c-c59fb692d356",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 6: Timely response to events",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "39d0d46d-49aa-5416-9be3-74f9de049388",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 2: Use control",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "1498511b-f0d0-5e8a-994f-ee9e4b24a826",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 6: Timely response to events",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "2dc70fb4-f5ec-5f25-b49d-ce026a3616a1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 2: Use control",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "2c2a5888-f678-55bb-80f6-f5cf4ef8470a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 6: Timely response to events",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "9bead63f-6c1f-5657-958c-1a9dbfb1486b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 3: System integrity",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "dc138319-cc55-5403-8b0c-ed2a382fcfda",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 6: Timely response to events",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "99c6a192-e66e-592f-bb8b-ce2618bfea21",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 6: Timely response to events",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "fc4d9eec-9e24-5727-8efe-e3a72121e4cc",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 6: Timely response to events",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "210e049a-64e8-58d7-a3c0-c130a2e949e5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 6: Timely response to events",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "1a6e6d96-d34c-52be-b80d-2f8da015f6b7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 6: Timely response to events",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          },
+          {
+            "uuid": "6f6ac74a-d427-5823-ae60-a2a6c4e27eeb",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Foundational Requirement 6: Timely response to events",
+                "resource-uuid": "93e0e17e-4945-578b-927c-8ef8068c6557"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

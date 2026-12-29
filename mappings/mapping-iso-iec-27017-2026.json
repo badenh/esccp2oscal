@@ -1,0 +1,4588 @@
+{
+  "mapping-collection": {
+    "uuid": "cf3879ff-4f9b-5bf6-822f-4aa52ced9128",
+    "metadata": {
+      "title": "ESCCP \u2192 ISO/IEC 27017:2026 informative references",
+      "last-modified": "2026-12-01T22:49:10+00:00",
+      "version": "2026-12",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "value": "DOE/CESER Energy Sector Cloud Cybersecurity Profile"
+        },
+        {
+          "name": "source-date",
+          "value": "2026-12"
+        },
+        {
+          "name": "mapping-layer-status",
+          "value": "draft-oscal-control-mapping-model"
+        },
+        {
+          "name": "relationship-semantics",
+          "value": "informative-reference (related-guidance, not equivalence)"
+        },
+        {
+          "name": "target-framework",
+          "value": "ISO/IEC 27017:2026"
+        },
+        {
+          "name": "target-framework-citation",
+          "value": "ISO/IEC 2026"
+        }
+      ]
+    },
+    "mappings": [
+      {
+        "uuid": "ac7c23cf-cc9e-57aa-bd65-07c699f94c04",
+        "source-resource": {
+          "uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded",
+          "href": "catalog.json",
+          "type": "catalog"
+        },
+        "target-resource": {
+          "uuid": "dc609741-87bd-529c-8fb3-10771463f597",
+          "href": "urn:esccp-xref:framework:iso-iec-27017-2026",
+          "type": "catalog",
+          "props": [
+            {
+              "name": "framework-name",
+              "value": "ISO/IEC 27017:2026"
+            },
+            {
+              "name": "framework-citation",
+              "value": "ISO/IEC 2026"
+            },
+            {
+              "name": "status",
+              "value": "unstubbed"
+            }
+          ]
+        },
+        "maps": [
+          {
+            "uuid": "75d6e0da-eccd-53ca-b55c-ca8aaef75c63",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.1: Policies for information security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "9ff33a1e-1201-5c28-83fc-78f29f0a9ab6",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.2: Information security roles and responsibilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "0f6d28b0-1e69-592e-8739-6f2c038f7af1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.2: Information security roles and responsibilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "6ddc69e8-aec7-5dd0-b6f5-437eebe012d9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.19: Information security in supplier relationships",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "027ebd8b-c797-5bce-b81d-1936789af7bd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.20: Addressing information security within supplier agreements",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "140c1890-8fb7-52da-a872-e1960a4cb751",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.31: Legal, statutory, regulatory and contractual requirements",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "10f4aac2-01a5-5763-8160-5529940a4535",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.20: Addressing information security within supplier agreements",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "e487d638-56a4-5a83-8742-5eada7124942",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.31: Legal, statutory, regulatory and contractual requirements",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "43c661dc-367c-5725-85b7-7973ec1be306",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.30: ICT readiness for business continuity",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "f7df3700-38d2-5ca7-a137-b2819ef63b5f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.19: Information security in supplier relationships",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "1afe6444-ecd6-5462-9b02-f46d136a7980",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.21: Managing information security in the ICT supply chain",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "bda16d23-8e84-5d2f-95a4-2e21e16c2364",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.oc-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.30: ICT readiness for business continuity",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "787a2ba4-2028-58a0-988e-25df03b13dd5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.1: Policies for information security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "7c75e477-a737-5adf-a058-449761dc683f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.1: Policies for information security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "0a3aede9-df7c-5e93-b435-1e7fddc7d6ea",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.1: Policies for information security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "13463fed-a699-56b6-be01-c1d68e78c529",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.1: Policies for information security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "1e1e4f9f-9c4f-5c67-8812-a3c299c2961f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.1: Policies for information security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "7af62615-6149-5491-b2cb-f596af43d407",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rm-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.2: Information security roles and responsibilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "f266e91c-d016-55ba-997d-4949deb446fe",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.2: Information security roles and responsibilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "086e5040-537d-5779-b103-8342dc90a4a8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.4: Management responsibilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "eeb7aace-41ac-5591-9e8c-03da2703f1c2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.2: Information security roles and responsibilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "4b65ecff-48d3-55c7-a648-6bbffe5bfde0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.10: Acceptable use of information and other associated assets",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "e390337f-c02a-52b2-91c2-93068d57d650",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.36: Compliance with policies, rules and standards for information security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "8345d809-fd1a-5ead-b908-2092026982d5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 6.1: Screening",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "bb90ff84-cd12-5234-8cb5-0e0f46ab872d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 6.2: Terms and conditions of employment",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "9d7a51bc-df4c-558e-b1d5-a504773af3a0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 6.3: Information security awareness, education and training",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "e5bddbaf-7c08-5446-9a35-340b49915866",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 6.4: Disciplinary process",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "3cb4dbea-cb09-5f1a-a143-5990e1d0c5e4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 6.5: Responsibilities after termination or change of employment",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "4de33169-417e-5c78-8fd9-dbec22cfd85c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 6.6: Confidentiality or non-disclosure agreements",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "342cfab1-01a6-5cf4-b895-579be0bfa256",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.po-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.1: Policies for information security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "6fc15834-d1f3-5eab-bf22-b62cd8697b2b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.po-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.1: Policies for information security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "c78fbf2a-b7be-5139-be5e-f77a360b847f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.ov-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.35: Independent review of information security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "6645c28d-0bac-5c12-ba30-c2ac4ee31f5b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.1: Policies for information security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "fc3f6268-b1ef-5195-9cd3-272b90e0dc71",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.2: Information security roles and responsibilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "7c39d3e8-3d75-5694-9006-e00d05090173",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.19: Information security in supplier relationships",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "c43c6140-2048-51ba-968b-7e90822f6606",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.20: Addressing information security within supplier agreements",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "1f6d9fab-61d9-5f03-8cea-e5e995114cab",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.21: Managing information security in the ICT supply chain",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "b80b1a9a-4a6a-5bbf-a14b-39ae6d43f4ff",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.23: Information security for use of cloud services",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "3c67f71a-7616-5ed0-a928-37a0e20958a4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.38: CLD - Shared roles and responsibilities within a cloud computing environment",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "2a78c81c-4f97-5265-8fb3-fa48abf82558",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.39: CLD - Agreement on the roles and responsibilities of the cloud service partner",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "6d0992d9-a227-55f1-b331-83af33fde1bc",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.9: Inventory of information and other associated assets",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "3ad0c1ac-9fdd-5f29-9266-8ad9e047bce0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.21: Managing information security in the ICT supply chain",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "96461a58-6829-530a-8bdd-777e3e259709",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.19: Information security in supplier relationships",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "3e8b1cf0-3ddb-57cc-9dfe-e32b06a3eed8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.20: Addressing information security within supplier agreements",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "72e752d5-5f0f-5456-a48e-425bbdc0f2d3",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.21: Managing information security in the ICT supply chain",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "174c275e-ade0-5308-aa96-c2a38f8a5498",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.31: Legal, statutory, regulatory and contractual requirements",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "e6685ca6-b669-5314-ae2f-bc5e160181d4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.21: Managing information security in the ICT supply chain",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "35427914-c08a-5924-ac77-6c9bb4959c7a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.23: Information security for use of cloud services",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "405a4435-dff7-5fcf-9c57-d98d1a879039",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.19: Information security in supplier relationships",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "4001d405-41d0-56b7-9549-0f1a7a1b141e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.21: Managing information security in the ICT supply chain",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "bc7e5c6e-4d99-56bf-b9a6-a17899dfbff3",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.22: Monitoring, review and change management of supplier services",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "a74122d2-40ad-53c4-a234-256212a23065",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.23: Information security for use of cloud services",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "5457a8ac-24fd-5035-b75e-c1db2face50e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.19: Information security in supplier relationships",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "931a89d0-503e-52b5-9b0e-dddb7252b268",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.20: Addressing information security within supplier agreements",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "264df253-bc18-5cde-8ffa-821d48c6a239",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.24: Information security incident management planning and preparation",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "7a5e87cc-0195-5344-9c16-caa6881d2d50",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.30: ICT readiness for business continuity",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "1de2109b-2ec2-5321-b186-1583491ceca6",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.11: Return of assets",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "78e1e392-ed3c-50eb-8ded-3ced11dc6c45",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.19: Information security in supplier relationships",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "e6c878b5-2ff7-51a1-be90-c100fb8035fe",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.20: Addressing information security within supplier agreements",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "7248004c-aa05-5ded-86c0-9c5f1e7ac71b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.21: Managing information security in the ICT supply chain",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "136a179b-f961-5f4c-b264-b97fcae776d7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.23: Information security for use of cloud services",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "bdfe7bd7-ff90-5cfc-a210-6cdd27a1f1df",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.sc-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.10: Information deletion",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "1a06c445-a6d6-56fc-9546-3841ed0bebb2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.9: Inventory of information and other associated assets",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "cd061c82-d676-5636-811e-fffc981ee157",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.9: Inventory of information and other associated assets",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "37c80eb7-1c56-50b7-838a-453fcfe3ce74",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.20: Network security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "ef322d9b-7875-5dc1-9c7e-972d518e9ddd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.9: Inventory of information and other associated assets",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "2ba7a8aa-005f-58cc-b763-48dca5a7623f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.19: Information security in supplier relationships",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "a2878fe8-91ef-5071-bd4b-1e5198107c43",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.9: Inventory of information and other associated assets",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "8ab73da1-df1e-5a2f-bc3d-d4e6ad1b08d7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.12: Classification of information",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "19040a52-4be2-56bf-80dd-7c2c5e48eabf",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.9: Inventory of information and other associated assets",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "b7a727e2-a38d-5540-aa35-2fa2d11f1c0d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.12: Classification of information",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "47e61c13-1ef4-5511-93d1-deac595b4d09",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.13: Labelling of information",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "2769c38c-c5d2-5839-90c8-328c60b32e77",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.9: Inventory of information and other associated assets",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "9df498c1-b573-5a18-9331-32543e1abd70",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.9: Configuration management",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "ddf5f952-fa6c-5f86-b318-e4dbff007efe",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.10: Information deletion",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "368ff528-1bc2-54e2-86c3-16ff3203adc5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.19: Installation of software on operational systems",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "ff657c7d-ba90-5cd7-b248-04e16873eeba",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.27: Secure system architecture and engineering principles",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "d49caf7e-a415-5145-80b8-402083e974cd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.32: Change management",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "566ad4f5-6682-5845-84b1-eab520a0c9ff",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.8: Management of technical vulnerabilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "6aee160d-560b-5ac1-a39c-661a2042dcbf",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.7: Threat intelligence",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "1c93f2ba-46b4-5004-bad6-9723d4fece87",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.7: Threat intelligence",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "6cf25d54-e2a6-5a55-8d82-f81154ecf3bd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.7: Threat intelligence",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "391ff4a9-8cc2-5022-a552-23f5a74a9ddc",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.8: Management of technical vulnerabilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "d6998d15-ee3d-517e-901d-69727cb26696",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.32: Change management",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "36897586-397f-556f-9bd5-ce80d6f5fcf4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.24: Information security incident management planning and preparation",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "de8cd30e-2951-50ea-89e1-3fdd8aee450f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "b7d4a0de-8dd8-5e12-a344-a7d06744d0e7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 6.8: Information security event reporting",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "16ed3ceb-5db4-5052-b08c-2eb630071965",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.8: Management of technical vulnerabilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "db3d2dce-d2bf-5996-bddd-9a7f44886d50",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.21: Managing information security in the ICT supply chain",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "4cda9f60-bb8b-5f7b-b486-eadd2a5e37d8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.29: Security testing in development and acceptance",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "6f77df83-9454-5d18-b8f8-38a7c4972e09",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.19: Information security in supplier relationships",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "78247b74-3ec7-54a7-8e0c-ab975b84fee4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.21: Managing information security in the ICT supply chain",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "83855087-bc11-5fe5-83e7-c1e626c66fca",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.35: Independent review of information security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "be1a29c6-ecf9-5155-a6ab-de479e79d8ef",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.24: Information security incident management planning and preparation",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "bb3eaae3-077a-552e-9ea7-68b836b7a4eb",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.27: Learning from information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "4611b2c1-f78b-5b3c-a1fa-90c346a57726",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.24: Information security incident management planning and preparation",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "18d4f724-0405-5fcf-9c82-6c8f83a5364f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.29: Information security during disruption",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "fd06b6b7-e34c-5f8e-b31a-9c9002b95016",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.30: ICT readiness for business continuity",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "8b6e4c0b-76d4-57ab-abcc-47af403d506d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.37: Documented operating procedures",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "e381783d-c8b9-5ca2-8dd0-5c3c5899fc02",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.16: Identity management",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "459e184b-2dcc-582a-ac5b-5afe2dab257e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.17: Authentication information",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "0ee8b5fb-0d94-5c08-8132-5c7e45e68517",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.16: Identity management",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "d4495d61-91d0-52f3-a41a-8d6240326fcd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.17: Authentication information",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "104dc1b4-1ecc-5c5b-8d8c-347a47a267ce",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.16: Identity management",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "0a375c51-68ec-565c-a398-b9d92d6ca950",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.17: Authentication information",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "a99b5fb4-6c97-574a-b813-8c9f3668e395",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.5: Secure authentication",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "01977fad-91d8-5c00-a836-7cda829f8190",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.17: Authentication information",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "d59c8aec-50c7-5518-a0f1-566398fcc77d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.5: Secure authentication",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "68df1958-b7d6-5732-8d54-7d0950ad3c34",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.24: Use of cryptography",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "6cc29a7e-464c-5d03-98f4-ac49d3d55c4b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.2: Information security roles and responsibilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "07d6e2cf-1c90-5a5d-8cd9-93f494882d07",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.3: Segregation of duties",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "ec31938f-235c-58bd-ad1c-99ead92d7b61",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.15: Access control",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "691378b0-0660-50d9-8f47-2c87cd27e160",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.18: Access rights",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "ecdc0467-384c-5d2b-8ce4-1166e06a8564",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.2: Privileged access rights",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "b5ed832b-260c-5baa-8be5-310a29d7ff66",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.3: Information access restriction",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "132047b2-8e52-5d82-bc0d-3ab14453adf8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.18: Use of privileged utility programs",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "71984c07-e493-5290-8b92-33789bee74d8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 7.1: Physical security perimeters",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "3f2dc6ca-499e-5ed3-83a9-91b52d115eef",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 7.2: Physical entry",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "940e9a86-2869-5206-931a-4b28634cd9c9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 7.3: Securing offices, rooms and facilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "a3e039a7-b325-50e2-9f0f-7d57dfc7802c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 7.4: Physical security monitoring",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "49bdf394-9d1a-5f10-8a58-cf98cb6f1fd2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 7.5: Protecting against physical and environmental threats",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "af31534a-68ee-5422-be30-05f531177acc",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 7.12: Cabling security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "852c95e7-1e20-54b8-8b99-995be5b45a56",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.at-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 6.3: Information security awareness, education and training",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "cf615f08-0016-5f46-8000-26b596a15244",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.at-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 6.3: Information security awareness, education and training",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "75097ca7-21a0-59da-ad2b-38f6adc81581",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.12: Classification of information",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "bc2968ca-38f0-5a8d-8744-ef8c8b366dec",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.15: Access control",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "7398bf9c-0063-5ebf-bdba-2fd86f16611a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.33: Protection of records",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "5d1dac81-b8e3-5afa-b6c6-e7f82e2a3348",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.34: Privacy and protection of PII",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "8e2c6c1f-b2f2-567a-899b-878c3befaadd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.24: Use of cryptography",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "71218fe4-b4ac-5f1e-8e79-996519c527e2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.14: Information transfer",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "fb8a3873-59c1-5d70-b8ce-4613b9e3b316",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.20: Network security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "484bf626-b442-5409-ab6c-2b6dca868a38",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.21: Security of network services",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "c0341220-8de9-521a-ba5b-d8a7dfffdbc2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.24: Use of cryptography",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "13d2e86f-0071-5160-9cff-d621f2ea86fd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.7: Protection against malware",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "c7ae1fe1-b89d-54ba-af6c-f1efa0846e4b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.12: Data leakage prevention",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "75f60d0f-7963-5e22-b1dc-196682bf766f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-11",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.13: Information backup",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "a8f32d79-b58d-597a-a0cb-a34c12b2aa97",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.19: Installation of software on operational systems",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "4cdffd1c-978e-5783-9954-8a247d11e3bb",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.32: Change management",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "619fa75b-f22d-5e46-ab1b-b8ca717b7bf7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.8: Management of technical vulnerabilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "338b251f-7ced-51f6-b486-275472141f68",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.19: Installation of software on operational systems",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "282ef2a1-4afe-5268-8fb6-f5ad279b9293",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.32: Change management",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "0589838b-fe23-573a-bd1e-5c7b78fc927b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.9: Inventory of information and other associated assets",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "f598b935-4196-53f6-bfee-2eecbf6a9466",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.11: Return of assets",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "da1e42ed-01b9-5fae-b497-f1c53791dd85",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 7.13: Equipment maintenance",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "bb119da7-07d5-5354-a56c-d8350e3c2718",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 7.14: Secure disposal or re-use of equipment",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "43303011-3c86-58f0-800b-11b7f4f40499",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.15: Logging",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "fe3979ae-884c-59fc-beae-dba033bf901e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.19: Installation of software on operational systems",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "fbd120bd-eb2e-5945-8bc2-c1245eb386fc",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.25: Secure development life cycle",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "08b192ef-b0a6-5a69-99d9-5d7c4af44dd1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.26: Application security requirements",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "4cf3499b-8920-566e-b222-8f92d5579b9f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.27: Secure system architecture and engineering principles",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "451f1bc7-d484-593f-86a8-55782eea6db2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.28: Secure coding",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "f82078ac-3a7d-55b2-91c0-618f446b6c2f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.29: Security testing in development and acceptance",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "428c7f67-cf37-5b77-aaa0-4124672f225d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.30: Outsourced development",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "2c4995cd-be30-5cd5-8551-0a8c8b9e7b99",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.31: Separation of development, test and production environments",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "c42698b3-1bf5-50d9-999a-8652784bcf79",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.7: Protection against malware",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "83054b24-a0d2-5cf3-b462-6d58a1a66e9d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.20: Network security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "15494118-cc90-5446-8582-0cb1551c5545",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.21: Security of network services",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "d9b17bf9-f5f5-582f-be15-c3e0827ed6d2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.22: Segregation of networks",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "0035f3a0-78f1-5bce-bd41-e8b7a547e568",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.35: CLD - Segregation in virtual computing environments",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "a2a211fb-0abf-5b10-9ca5-62fceb158d27",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 7.5: Protecting against physical and environmental threats",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "6b3102f5-613a-51a8-aa38-3ef052d040ed",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 7.8: Equipment siting and protection",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "33594cbb-257a-5cb0-8c91-f4f430184f54",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 7.12: Cabling security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "3151048d-8151-5458-8670-b3e8734e1dfa",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.29: Information security during disruption",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "5d8a621e-0de5-5d47-8eff-a8a9071b871c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.30: ICT readiness for business continuity",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "2b27a5b5-e2c3-5cdf-b5aa-c506180aa796",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 7.11: Supporting utilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "992899d4-cf5c-5275-a6a2-ffa63f7b38e3",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.14: Redundancy of information processing facilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "b759ee3e-4173-5ede-b8cb-3799722e542e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 7.11: Supporting utilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "3ff9df39-90a7-5b50-b487-3b98c53304fb",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.6: Capacity management",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "80178e02-9e67-54b0-9f1a-1fb174689875",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.15: Logging",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "15caf7fa-0a8b-53ad-b7d9-c54879e5e450",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.20: Network security",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "0ae13325-ef38-5a9e-bcfd-f2909285ccf9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.21: Security of network services",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "51e96eef-4f37-5065-bef7-546647660ce2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.35: CLD - Segregation in virtual computing environments",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "dee4a255-79b6-5c30-84d9-9692cc475db8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.36: CLD - Detection and prevention of unauthorized use of cloud services",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "14a5e1f3-0201-5ff7-a772-5e06f61a9a32",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 7.1: Physical security perimeters",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "2daa5bf9-4e05-5bd1-9333-69d7d82a06e7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 7.2: Physical entry",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "8aae794f-e98c-567a-8f2f-61756eab9d65",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 7.3: Securing offices, rooms and facilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "f99d6d98-f4a6-5b30-82a0-129b2c5cb115",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.15: Logging",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "b8638439-0324-551e-bce9-c175df5ded9d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.16: Monitoring activities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "974a1972-8691-5d0e-8709-704530b05648",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.36: CLD - Detection and prevention of unauthorized use of cloud services",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "95c337a9-fb7b-5c88-ad3b-9bb59e707c55",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.15: Logging",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "a3e22255-13c7-51a4-9ef7-3ef224121490",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.16: Monitoring activities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "a6642b01-f9a3-55b7-8d95-05878bad8453",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.36: CLD - Detection and prevention of unauthorized use of cloud services",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "61c03e3e-25ab-5d63-bbe2-107d8e511013",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.15: Logging",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "2d767ca7-40cb-5a2a-8c88-a32e88c1eb58",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.16: Monitoring activities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "48d61ca4-e3cc-58a4-978c-0bb3de70109d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.23: Web filtering",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "85d4f39e-1a33-51cc-a67d-8031d8d77e61",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.36: CLD - Detection and prevention of unauthorized use of cloud services",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "ca0c0203-f78f-53dd-9fe8-5f7786b792ea",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.25: Assessment and decision on information security events",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "92b17c8b-d237-52a9-ad0f-ef4e1162939a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.28: Collection of evidence",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "bf40a057-996b-5478-ac74-84cb4f9b3c89",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.15: Logging",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "d54187f6-cfb8-57dd-996b-be68f49bfba0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.25: Assessment and decision on information security events",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "58914ef6-1bc1-5564-ac9a-2a48f6c12483",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.25: Assessment and decision on information security events",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "a89e3770-8674-5b21-bfd0-4d227da09f6a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.7: Threat intelligence",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "384f063b-2f86-56d5-ab91-dd3d56b17147",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.25: Assessment and decision on information security events",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "204bc4bd-191b-52aa-beda-9dc78f13ebc2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "4efe01dd-58f9-5234-965c-35ec2851837f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "506f2107-7b08-5d47-a134-d591dcbf2e5f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "52746add-10a0-5e6d-b535-a9b58cf5e36e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "3ddf25c5-c35f-5d1c-b674-92af323ab521",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "c27c6313-65b4-5bd5-afec-4ab4b10dcf88",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "878cccd0-46a4-51b3-b17f-e2f8c3c2e785",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "90336cf4-a553-5523-9479-d12be04140eb",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.28: Collection of evidence",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "f79f4fd4-bc08-5edb-9c68-c514c8b4d089",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "4e3efede-925d-5d75-a2ae-f1fd6f7473bf",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.28: Collection of evidence",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "e09b6239-dd78-5965-b951-a2ba5047d30a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "ba1c041b-32da-5f84-9443-2647fc230237",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.28: Collection of evidence",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "77676d54-65e8-5420-90b8-7261f425d35d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "2fa6d061-89fc-5018-8910-3219205932d6",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.co-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.5: Contact with authorities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "c9f94bab-38d2-5288-8f41-9d7fe4a77762",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.co-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.6: Contact with special interest groups",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "cb71f9b5-0e33-5301-ab7b-e00c30893d76",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.co-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "5b38ba96-addc-5586-a2eb-c5fa19d28381",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.co-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.6: Contact with special interest groups",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "81c8e5a6-fa91-5757-8c61-020ec0a232ff",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.co-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "4d91d446-daa6-53d3-9063-8526cad1ae5b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.mi-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "2446bbea-831b-5bc6-8448-e5dbf15ee22d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.mi-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.8: Management of technical vulnerabilities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "3be6618f-dcf9-580c-bdce-30f275e176cb",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.mi-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.32: Change management",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "ff91134d-64ba-5331-9976-566d8c4b4354",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.mi-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "c3676564-7ac8-52fb-8635-6fdb15406b0b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "84ca951a-b185-554b-8b1e-2ce2ed6d5367",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "55ec2310-e38d-57b3-bd5d-4ca7f33e40e3",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "e5f13da8-9c42-5ac5-91d3-1345a308ad4e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 8.13: Information backup",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "f5a406ac-1337-54a0-9c7d-64f0b945905e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "2b2002c1-3b94-5a7c-ba35-d33b4d74d5d2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "42664432-77b1-591b-995a-1f26528924cd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "abea9338-7d3d-5bd4-83b5-79aa2c3d7e30",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.co-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.5: Contact with authorities",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "ba5860c4-297b-5e07-9df2-7115c48c98a0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.co-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "602180d8-d36c-5baa-830a-4502e6db42a3",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.co-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.6: Contact with special interest groups",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          },
+          {
+            "uuid": "6b49536c-a452-50c2-9beb-9919fde6fc09",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.co-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Control 5.26: Response to information security incidents",
+                "resource-uuid": "dc609741-87bd-529c-8fb3-10771463f597"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

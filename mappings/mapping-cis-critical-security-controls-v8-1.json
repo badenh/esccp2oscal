@@ -1,0 +1,1368 @@
+{
+  "mapping-collection": {
+    "uuid": "ad2cf8f3-cac0-5313-a6ae-4cf63ac458bc",
+    "metadata": {
+      "title": "ESCCP \u2192 CIS Critical Security Controls v8.1 informative references",
+      "last-modified": "2026-12-01T22:49:10+00:00",
+      "version": "2026-12",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "value": "DOE/CESER Energy Sector Cloud Cybersecurity Profile"
+        },
+        {
+          "name": "source-date",
+          "value": "2026-12"
+        },
+        {
+          "name": "mapping-layer-status",
+          "value": "draft-oscal-control-mapping-model"
+        },
+        {
+          "name": "relationship-semantics",
+          "value": "informative-reference (related-guidance, not equivalence)"
+        },
+        {
+          "name": "target-framework",
+          "value": "CIS Critical Security Controls v8.1"
+        },
+        {
+          "name": "target-framework-citation",
+          "value": "CIS 2024"
+        }
+      ]
+    },
+    "mappings": [
+      {
+        "uuid": "e61e3594-f34f-5539-8581-2a0ff6579a5a",
+        "source-resource": {
+          "uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded",
+          "href": "catalog.json",
+          "type": "catalog"
+        },
+        "target-resource": {
+          "uuid": "fb597130-01be-5073-b11a-15b03c3151ac",
+          "href": "urn:esccp-xref:framework:cis-critical-security-controls-v8-1",
+          "type": "catalog",
+          "props": [
+            {
+              "name": "framework-name",
+              "value": "CIS Critical Security Controls v8.1"
+            },
+            {
+              "name": "framework-citation",
+              "value": "CIS 2024"
+            },
+            {
+              "name": "status",
+              "value": "unstubbed"
+            }
+          ]
+        },
+        "maps": [
+          {
+            "uuid": "d2611518-5f93-59c6-8ef4-7fb88f303da9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "gv.rr-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "6: Access Control Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "118d0798-119c-50f6-b5fa-3d8ffba1d5e6",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "1: Inventory and Control of Enterprise Assets",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "f308f522-fae3-5a74-b660-900b7443e64b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "2: Inventory and Control of Software Assets",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "b7b6ee7c-edcc-57bf-a69f-4d49fc2e5710",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "12: Network Infrastructure Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "91dccf73-3243-59bd-9eba-33be97cc77a6",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "15: Service Provider Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "4695f68f-1175-52db-b267-961260e229ff",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "3: Data Protection",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "9f56fd34-76f4-554d-8090-3a15dafeeca3",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "1: Inventory and Control of Enterprise Assets",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "8e175787-bfa1-5b3b-a85b-b1f2bb3a29ff",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "2: Inventory and Control of Software Assets",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "af913ba6-aee6-545d-a54e-b44e12f86014",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "3: Data Protection",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "746d1abe-dbaa-5b2a-9d8e-d88afe2c47ca",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "4: Secure Configuration of Enterprise Assets and Software",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "e95c6846-b317-5915-85a2-bee9081a53d1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "7: Continuous Vulnerability Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "b696ce40-31d8-5532-8683-39fca585b9f0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "2: Inventory and Control of Software Assets",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "c65b8945-ebe3-55f9-8ac9-03ff83ea3305",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "7: Continuous Vulnerability Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "efa815c0-3a5a-5c9f-a2bc-fee30de26fdf",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-10",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "15: Service Provider Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "4f24a889-2dbe-5f84-9fb1-3e51c8ef9ebb",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "11: Data Recovery",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "361f2c1f-372c-5a6e-a7cf-c8bb8fa5db20",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "17: Incident Response Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "854bd192-b08b-523c-a25f-671245982765",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "18: Penetration Testing",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "6f6864ba-02bd-5c12-911d-9e9f17fe11be",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "17: Incident Response Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "e0615c48-555b-5e57-91d3-78f23487610b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "17: Incident Response Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "22a4e2e9-fd81-5c07-b3a7-bb05b17c6008",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "5: Account Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "4bf14d33-afe4-5d7e-a6b0-13a1ec66661b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "5: Account Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "8bcc939e-f4ce-530a-b788-c8172040c672",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "6: Access Control Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "4042cffd-2598-5226-85fd-2378ab732113",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "6: Access Control Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "833efb0d-d809-5016-850c-df41b9e9d5c1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.at-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "14: Security Awareness and Skills Training",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "d73591d3-6f72-5b62-a8c8-a66a0da28a29",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.at-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "14: Security Awareness and Skills Training",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "0d4a29eb-926b-5162-a4a7-6044de48d55e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "3: Data Protection",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "1723fd2d-ab9b-5673-b7ab-6e08bc8d44a9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "3: Data Protection",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "108ef38a-499c-5555-8826-df64106e102e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-11",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "11: Data Recovery",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "a8f8ada9-4546-5483-a775-c0f156cd6a92",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "4: Secure Configuration of Enterprise Assets and Software",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "f7f22664-e9e0-5834-b85e-7a06a403f9eb",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "2: Inventory and Control of Software Assets",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "85a612f5-caa7-597a-8a8c-fbbcac483835",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "4: Secure Configuration of Enterprise Assets and Software",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "cad28969-f000-5536-90b0-ea26b431823e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "3: Data Protection",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "4d2d1ff4-e90a-5133-869c-f16cf3c0207d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "8: Audit Log Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "65c12cd6-6525-53f6-bb21-00064a9738dd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "2: Inventory and Control of Software Assets",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "bc1ac8b7-7950-52e9-8a9c-6a80fba7dd40",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "16: Application Software Security",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "6b2c24d7-78a7-5175-87f2-cccd42018386",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "3: Data Protection",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "90a483ca-2239-5b27-a134-23fc0913a777",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "12: Network Infrastructure Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "90d14297-6208-5673-b2eb-de248f7aafe5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "13: Network Monitoring and Defense",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "130230d7-5205-5260-820f-e4494e3c7cf8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "13: Network Monitoring and Defense",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "1805bf3b-c815-5e9a-b182-5ff978334c1e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "8: Audit Log Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "be31b3d1-c1b3-5a9a-afb3-2674c9708840",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "13: Network Monitoring and Defense",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "f7532dc2-9f89-5085-86b3-1dcfdd6629ea",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "8: Audit Log Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "a05ce2a5-b17c-5495-ab1e-7f8ce786b61d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "13: Network Monitoring and Defense",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "4d37773b-3be7-54f8-a14a-f5e7061d7174",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "15: Service Provider Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "be8a9800-743e-56e5-a89a-c9519600edb3",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "8: Audit Log Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "82797891-02dc-57b1-bee4-36d6215501c1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "9: Email and Web Browser Protections",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "a9c2288e-01f2-5ffe-babb-59df90365928",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "10: Malware Defenses",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "bbfdb657-bc6c-567a-9815-814bd2a74396",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "13: Network Monitoring and Defense",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "e35b2e89-1dfd-5c6e-9ddc-88c681aa2263",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "8: Audit Log Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "316c1f7e-c7d2-5fc8-83ee-e2487f649341",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "8: Audit Log Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "7e181477-d035-5206-a1af-7ddb31797d3d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "13: Network Monitoring and Defense",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "2ff5aa2e-4987-54f0-b4b6-702a4fb9664f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "17: Incident Response Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "c3817eea-0599-5ec1-9650-48150bbea4da",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.co-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "17: Incident Response Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "92400bf2-6149-5b86-b5fd-c42cc2978a30",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.co-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "17: Incident Response Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "f7078bd7-7b9f-5c91-be55-8d0360c006b5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.mi-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "17: Incident Response Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "fb3d07f1-5e72-57b2-9e7a-32ee850f6ff6",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.mi-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "17: Incident Response Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "5885cd82-2094-59c3-89b9-32007576cdc0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "17: Incident Response Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "69e18321-a26b-5103-8eb3-ea3bd8108106",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "11: Data Recovery",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "4e66733d-1781-50af-8a86-2caf1aa70d36",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "17: Incident Response Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "75836d1d-0809-573f-be4a-58f8189e1344",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "17: Incident Response Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "2525a6dd-f29a-53a0-ae63-29ad1cc1ca8e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "17: Incident Response Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "0a2c7248-2727-5a19-87a7-bed7fee76ff9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "17: Incident Response Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "faefd210-387b-55dd-9694-6a2ea7349857",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "17: Incident Response Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "68de693c-e540-5122-ada5-7c56a6db189f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.co-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "17: Incident Response Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          },
+          {
+            "uuid": "6f87197c-13a0-5351-940b-68045c6bb9e6",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.co-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "17: Incident Response Management",
+                "resource-uuid": "fb597130-01be-5073-b11a-15b03c3151ac"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

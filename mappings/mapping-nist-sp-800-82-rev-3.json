@@ -1,0 +1,1708 @@
+{
+  "mapping-collection": {
+    "uuid": "83511e7c-449b-5349-a9ff-8958a32c680e",
+    "metadata": {
+      "title": "ESCCP \u2192 NIST SP 800-82 Rev. 3 informative references",
+      "last-modified": "2026-12-01T22:49:10+00:00",
+      "version": "2026-12",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "source",
+          "value": "DOE/CESER Energy Sector Cloud Cybersecurity Profile"
+        },
+        {
+          "name": "source-date",
+          "value": "2026-12"
+        },
+        {
+          "name": "mapping-layer-status",
+          "value": "draft-oscal-control-mapping-model"
+        },
+        {
+          "name": "relationship-semantics",
+          "value": "informative-reference (related-guidance, not equivalence)"
+        },
+        {
+          "name": "target-framework",
+          "value": "NIST SP 800-82 Rev. 3"
+        },
+        {
+          "name": "target-framework-citation",
+          "value": "NIST 2023b"
+        }
+      ]
+    },
+    "mappings": [
+      {
+        "uuid": "212f0bf0-3edc-55e0-89d7-966a701e5076",
+        "source-resource": {
+          "uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded",
+          "href": "catalog.json",
+          "type": "catalog"
+        },
+        "target-resource": {
+          "uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff",
+          "href": "urn:esccp-xref:framework:nist-sp-800-82-rev-3",
+          "type": "catalog",
+          "props": [
+            {
+              "name": "framework-name",
+              "value": "NIST SP 800-82 Rev. 3"
+            },
+            {
+              "name": "framework-citation",
+              "value": "NIST 2023b"
+            },
+            {
+              "name": "status",
+              "value": "unstubbed"
+            }
+          ]
+        },
+        "maps": [
+          {
+            "uuid": "84564bc2-27ed-5f12-b021-c20be2ce972c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.AM: Asset Management",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "4ed8b712-d18b-5abb-92d3-161c6bcd5668",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.AM: Asset Management",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "1f235b62-4531-5e19-9a6a-9ae66b1b0d02",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.AM: Asset Management",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "f9131b13-734d-5f43-b11b-873560eb0928",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.DS: Data Security",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "f26b6a67-0144-5d8d-9566-4b770386d19a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.am-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.IP: Information Protection Processes and Procedures",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "3e5339b4-4c06-5ed5-ad82-a3e9c64b1fb1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.RA: Risk Assessment",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "fe207aa6-8e08-5aea-a9f0-e81a20fdb8b4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.RA: Risk Assessment",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "342dc2c4-f6be-5859-9d38-3e1df8cf7106",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.RA: Risk Assessment",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "1fbcd43f-bc53-52bc-90b2-a968749c139d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.RA: Risk Assessment",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "ddf6f55d-895e-50be-8160-9aa4a2388904",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.RA: Risk Assessment",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "d9759603-2567-54ec-bc7d-1ddc918927e0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.RA: Risk Assessment",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "af2d9d9b-9d96-51c8-a5ae-6a7876e9fdb8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.ra-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "ID.SC: Supply Chain Risk Management",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "6dabeb69-133a-5644-9363-88b17207ac55",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "id.im-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.CM: Security Continuous Monitoring",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "b2297d7e-4cea-58b2-9305-04957aec1097",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.AC: Identity Management and Access Control",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "e208a24a-fecb-587a-a5a0-781518811f0b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.AC: Identity Management and Access Control",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "3ef781f6-c8ad-5fd1-b004-5e79dc370adc",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.AC: Identity Management and Access Control",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "4d6bb04b-0873-5805-a467-00559989a017",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.aa-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.CM: Security Continuous Monitoring",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "644548e7-5d44-5298-a67f-4a7512abaaeb",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.at-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.AT: Awareness and Training",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "aae0e77f-993a-522f-83fd-bb61d8af11d7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.at-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.AT: Awareness and Training",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "3d27b4cb-4e91-53bc-ba37-f6a19b93d226",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.DS: Data Security",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "42db9a90-142a-5813-b823-9d4afe540e42",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.PT: Protective Technology",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "467c1a73-37f9-5f4e-84f9-d3543ce2c6e8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.DS: Data Security",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "6853e108-0dde-5d7f-bf85-c30ea46b0c95",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.PT: Protective Technology",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "9e542671-61b3-5a9c-8829-be71182d90d0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ds-11",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.IP: Information Protection Processes and Procedures",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "19fd23a6-ce50-5d3c-8f36-6ca3f0706fa9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.IP: Information Protection Processes and Procedures",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "5263f60a-bd7f-5b0d-877c-5425f2008d30",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "Flaw Remediation and Patch Management",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "93bfaffd-7d73-5119-8a2f-6342698112fa",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.PT: Protective Technology",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "27148a2f-d373-568d-b8a4-7d5b29660eb9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.IP: Information Protection Processes and Procedures",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "abdde611-1415-589b-8578-ff340276f0dc",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.MA: Maintenance",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "3694cc34-63ae-59ad-8dd1-a8e81cc66368",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.CM: Security Continuous Monitoring",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "88064616-70a0-52bf-902e-965291864e2a",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ps-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.IP: Information Protection Processes and Procedures",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "af229322-4be3-55a5-aa39-8dea578ff9c7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.AC: Identity Management and Access Control",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "16169a5c-7532-5927-9766-b7fc3e64f089",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.IP: Information Protection Processes and Procedures",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "bc04a394-a5d3-5c6c-bc04-c218070f5a44",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.PT: Protective Technology",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "e4db432a-bf23-52f5-a185-ad5f1eb9e4b0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "pr.ir-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "PR.DS: Data Security",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "62654303-d183-51e4-ac4c-5c4ee4bbbd1b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.CM: Security Continuous Monitoring",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "109159f1-477e-585f-b828-6f96e0d80b4f",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.AE: Anomalies and Events",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "b887cc27-77da-58ce-8d3a-14caa6d7c9b1",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.CM: Security Continuous Monitoring",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "2ac4211d-cbb6-5531-9bb1-bf0b70d4e1a2",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.AE: Anomalies and Events",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "2d72b6d8-01ed-52ed-96f3-55b26c655e46",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.CM: Security Continuous Monitoring",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "4b0564d2-515c-5192-9c8f-2dfef20b08b9",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.AE: Anomalies and Events",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "8f761b98-6f85-5e77-9164-35789fcd49fc",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.CM: Security Continuous Monitoring",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "d9fa98a2-d61c-5cad-b8ca-f794d9377bd8",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.cm-09",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.AE: Anomalies and Events",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "f812126d-68d4-510d-8464-e2bfba55abc5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.CM: Security Continuous Monitoring",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "c886e492-31b1-59b9-b5e7-cb47ad2bce9c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "de.ae-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "DE.AE: Anomalies and Events",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "381bdf9e-fe28-5ac8-a58d-a5a966300cbc",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.RP: Response Planning",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "d0d8cabd-8893-5e3b-aa79-df313206f00e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.CO: Response Communications",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "432222f8-a739-512f-a6d5-252d1be9fdec",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.AN: Response Analysis",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "1223bdfa-0b6c-5a74-b542-a048bdcc9543",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.MI: Response Mitigation",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "d457ed85-8708-5248-9828-aa4eded2a129",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.RP: Response Planning",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "6ba2d229-e27e-5d64-afa4-ec02a8e73948",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.CO: Response Communications",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "0d53c8fb-d0c8-507b-8557-043c83a0e822",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.AN: Response Analysis",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "5e509fb3-5eb5-5ff4-86a7-951ce1a5b604",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.MI: Response Mitigation",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "f41d8719-9214-5eb5-91b7-fdf683f9c948",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.RP: Response Planning",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "82f5c5c0-c447-5f68-8228-6023835c115c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.CO: Response Communications",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "b2412cfa-ad7b-5023-8b2f-4b524628601b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.AN: Response Analysis",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "37d82974-5488-5bfe-8615-73b6de2417d5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.MI: Response Mitigation",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "50c013e1-1343-5e14-8a3f-6b7266f846e4",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.RP: Response Planning",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "cca6a7f7-ccb7-50b7-bcfa-1afc65fdece0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.CO: Response Communications",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "87abe262-5f75-58d2-b863-f659c914bbfa",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.AN: Response Analysis",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "153b066a-e869-57c5-9cfb-355952426401",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.MI: Response Mitigation",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "75016bee-aeea-5122-825a-35d6c1c57ccd",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.RP: Response Planning",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "02c24372-ac2b-545e-b384-44bdc8eb338e",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.AN: Response Analysis",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "d5df1118-d9ba-5819-ad0c-3f757b0294f5",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.ma-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.IM: Response Improvement",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "2c8c8cec-7e3e-59cd-be5a-29d3b3250a09",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.AN: Response Analysis",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "1cd5f8ec-cff8-573b-b2a3-ed2d86e4c227",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.AN: Response Analysis",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "a1218f5c-cd86-5ada-985f-45a3c682abf6",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-07",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.AN: Response Analysis",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "a1bec262-a46c-5004-95a0-79054c1b5d9b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.an-08",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.AN: Response Analysis",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "323461ac-9e54-5f5a-928c-24092d7a5aa0",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.co-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.CO: Response Communications",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "642fa8d0-bacd-58d4-8199-35e4b5c73782",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.co-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.CO: Response Communications",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "858ca81e-20bd-51ea-898e-f306b2b0d18c",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.mi-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.MI: Response Mitigation",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "0074b80f-ae8f-5f42-b7a8-d943c7d72009",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.mi-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.IM: Response Improvement",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "928ba543-31c3-511e-90ae-4d9d7ee71dce",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.mi-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.MI: Response Mitigation",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "50f57343-93d3-58a2-861e-7b904cc5168b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rs.mi-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RS.IM: Response Improvement",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "12688c5d-938d-5d24-a7c8-55a0d462f313",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-01",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RC.RP: Recovery Planning",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "aac83e1b-f81e-58f5-a995-5dee4f038982",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-02",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RC.RP: Recovery Planning",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "c1d8b986-7e36-5219-9746-fe4c10246b01",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RC.RP: Recovery Planning",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "b539177b-83a7-5a40-abfd-9713d55f226d",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RC.RP: Recovery Planning",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "8f3d1b81-72fe-5f3a-bdc4-1117a0c6cd5b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-05",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RC.RP: Recovery Planning",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "1d7713ff-8a8a-52d5-b43b-9a1c3784625b",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.rp-06",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RC.RP: Recovery Planning",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "b04f9df6-8efb-5a9c-8c60-66327df529f7",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.co-03",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RC.CO: Recovery Communications",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          },
+          {
+            "uuid": "5d1b4083-d18d-5929-be8b-17f80e3c6798",
+            "relationship": {
+              "name": "related-to"
+            },
+            "sources": [
+              {
+                "type": "control",
+                "id-ref": "rc.co-04",
+                "resource-uuid": "2a230d67-73b0-59d9-8457-91ba1b51aded"
+              }
+            ],
+            "targets": [
+              {
+                "type": "control",
+                "id-ref": "RC.CO: Recovery Communications_x000C_",
+                "resource-uuid": "0c0379e2-30b1-5980-a239-67b60b6882ff"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
